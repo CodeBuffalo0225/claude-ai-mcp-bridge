@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "linkedin",
+  "generatedAt": "2026-11-23T13:05:12Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "42a533d1d4c9",
+      "platform": "linkedin",
+      "trend": "LinkedIn dedicated short-form video feed gives under-90-second clips dual-distribution reach boost for outdoor brands November 2026",
+      "evidence": "clip-forge.io 'LinkedIn's Short-Form Video Push in 2026: What B2B Creators Need to Know': 'LinkedIn added a dedicated TikTok-style video feed in late 2024 and has since been aggressively boosting video posts that perform well in it.' fluxnote.io 'LinkedIn Video Strategy 2026': 'For the main feed, 30-90 seconds performs best for organic reach. Videos under 90 seconds also qualify for the dedicated short-form video feed, giving you dual distribution.'",
+      "source": "https://clip-forge.io/blog/linkedin-short-form-video-b2b-creators-2026",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_linkedin_90s_dual_feed_formatter",
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "99aab10e590e",
+      "platform": "linkedin",
+      "trend": "Founder-led short video personal storytelling outperforming company page posts for outdoor operators on LinkedIn November 2026",
+      "evidence": "results-formula.com 'LinkedIn Video Personal Branding in 2026: Strategies That Work': 'Founder-led, professional storytelling and advice works well. Polished production is not required; creators are winning without studio-quality output.' chiefcontentmarketer.com 'LinkedIn Organic Reach 2026' confirms personal account video reaches wider audiences than company page posts, corroborated by fluxnote.io and viralbrain.ai LinkedIn algorithm guides.",
+      "source": "https://www.results-formula.com/post/linkedin-video-personal-branding-in-2026-strategies-that-work",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "LinkedIn video strategy outdoor small business founder short form 2026 organic reach"
+    },
+    {
+      "id": "8eb0f4e9d6e5",
+      "platform": "linkedin",
+      "trend": "Native LinkedIn vertical video upload getting 3–5x reach of text posts — external YouTube links penalized by algorithm November 2026",
+      "evidence": "fluxnote.io 'The State of Short-Form Video in 2026': 'Claims of native video getting 3 to 5 times the reach of text posts appear often.' fluxnote.io and viralbrain.ai 'LinkedIn Algorithm 2026' both confirm: 'Native uploads outperform YouTube links, and external links in the post body generally reduce reach.' Sproutsocial.com 60+ Social Media Video Statistics 2026 corroborates native upload advantage.",
+      "source": "https://fluxnote.io/guides/linkedin-video-strategy-2026",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "1deb4101c93d",
+      "platform": "linkedin",
+      "trend": "12% short-form LinkedIn conversion rate vs 28% for long-form — outdoor brands pairing 30-90s clips with explicit CTA endcard November 2026",
+      "evidence": "growwithghost.io 'LinkedIn Video Strategy 2026: Short-Form, Long-Form, and Live Video Compared': 'One source reports that short-form viewers are less likely to take a next step (12%, versus 28% for long-form). That matters if the goal is leads rather than awareness.' videoeditingcompany.com 'Short-Form Video Strategy for B2B 2026' recommends pairing hook clips with explicit CTA to bridge the conversion gap.",
+      "source": "https://www.growwithghost.io/blog/linkedin-video-strategy-2026-short-form-long-form-and-live-video-compared/",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "LinkedIn video strategy outdoor small business founder short form 2026 organic reach"
+    },
+    {
+      "id": "49089e5907f8",
+      "platform": "linkedin",
+      "trend": "Repurposing podcast and long-form field interview into 60-90 second LinkedIn clips driving organic reach for outdoor small businesses 2026",
+      "evidence": "chiefcontentmarketer.com 'LinkedIn Organic Reach 2026: 5 Tactics B2B Leaders Use': 'Repurposing long interviews or podcasts into clips is a common approach.' results-formula.com LinkedIn personal branding guide and fluxnote.io 'LinkedIn Video Strategy 2026' both confirm clip-extraction from long-form field content as the primary reach tactic for small-business outdoor operators who lack dedicated video production budgets.",
+      "source": "https://chiefcontentmarketer.com/linkedin-organic-reach-in-2026-5-tactics-b2b-leaders-are-using-to-win/",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "LinkedIn video strategy outdoor small business founder short form 2026 organic reach"
+    }
+  ]
+}

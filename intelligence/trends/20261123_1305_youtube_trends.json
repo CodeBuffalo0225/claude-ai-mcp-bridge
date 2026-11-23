@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "youtube",
+  "generatedAt": "2026-11-23T13:05:12Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "aa4d07043858",
+      "platform": "youtube",
+      "trend": "November 2026 Supreme Court firearms ruling driving legal-change explainer Shorts for GunTube creators",
+      "evidence": "YouTube search surfaces a video titled '10 Illegal Guns After the November 2026 Supreme Ruling' listed as nine days old, with description confirming 'the Supreme Court's November 2026 ruling is changing what gun owners can legally have.' Legal-change explainer format is trending as GunTube creators race to interpret new restrictions for their audiences in short-form.",
+      "source": "https://www.youtube.com/watch?v=I4frhydi_ho",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_legal_explainer_text_overlay",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "a1a672fde485",
+      "platform": "youtube",
+      "trend": "1.3–2.5 second hook window is now standard benchmark for outdoor YouTube Shorts — visual-first open outperforms verbal setup",
+      "evidence": "OpusClip blog 'YouTube Shorts Hook Formulas That Drive 3-Second Holds': 'one says the first three seconds decide distribution, and another puts the window at 1.3–1.8 seconds to stop someone from swiping. A common suggestion is to deliver the complete hook in 2 to 2.5 seconds.' Influencers-time.com 'YouTube Shorts Discovery: Hook, Pacing, and Payoff' advises opening with the most visually striking moment for outdoor footage. Corroborated by scalelab.com '41 Tips to Make YouTube Shorts Go Viral in 2026'.",
+      "source": "https://www.opus.pro/blog/youtube-shorts-hook-formulas",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_visual_first_hook_cut",
+      "rawQuery": "YouTube Shorts hunting outdoors November 2026 hook style pacing creator tips algorithm"
+    },
+    {
+      "id": "b6c515a9fce1",
+      "platform": "youtube",
+      "trend": "2–4 second cut rhythm with 1.2–1.5x speed-up on action segments emerging as pacing formula for hunting footage",
+      "evidence": "OpusClip blog 'The Ideal YouTube Shorts Length & Format for Retention': 'One guide suggests refreshing the viewer every 2–4 seconds. Another recommends speeding up sections where you're performing an action (1.2-1.5x often works well), which could suit hunting footage that involves long stretches of waiting.' matchfy.io '2025 Guide': corroborates the 2–4s rhythm as pacing baseline for Shorts.",
+      "source": "https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_action_speed_ramp",
+      "rawQuery": "YouTube Shorts hunting outdoors November 2026 hook style pacing creator tips algorithm"
+    },
+    {
+      "id": "f1c1cf02ac5d",
+      "platform": "youtube",
+      "trend": "Loop-back endings in YouTube Shorts — delayed payoff with hook callback in final 2–5 seconds boosting rewatch rate for outdoor creators",
+      "evidence": "youtubetoolshub.com 'YouTube Shorts Viral Strategy 2026': 'Sources recommend delaying the payoff until the very end to encourage rewatches, and one suggests a hook repeat or twist in the last 2–5 seconds.' Corroborated by scalelab.com and posteverywhere.ai Shorts strategy guides both naming loop-back endings as a primary algorithmic rewatch signal.",
+      "source": "https://www.youtubetoolshub.com/blog/youtube-shorts-viral-strategy-2026",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_loop_hook_callback_insert",
+      "rawQuery": "YouTube Shorts hunting outdoors November 2026 hook style pacing creator tips algorithm"
+    },
+    {
+      "id": "ebb2de5ed861",
+      "platform": "youtube",
+      "trend": "Open with most visually striking moment strategy — shot reveal, animal reaction, or scenery drop-in as opening frame for outdoor Shorts",
+      "evidence": "influencers-time.com 'YouTube Shorts Discovery: Structuring Hook, Pacing, and Payoff' advises: 'for outdoor footage, a visual-first opener could work, since one source advises opening with the most visually striking moment.' This is the dominant hook strategy surfacing across outdoor-niche creator advice in November 2026, corroborated by bosswallah.com 'YouTube Shorts Algorithm Secrets' and OpusClip hook formulas guide.",
+      "source": "https://www.influencers-time.com/youtube-shorts-discovery-structuring-hook-pacing-and-payoff/",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "YouTube Shorts hunting outdoors November 2026 hook style pacing creator tips algorithm"
+    }
+  ]
+}

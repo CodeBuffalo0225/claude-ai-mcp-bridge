@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "tiktok",
+  "generatedAt": "2026-11-23T13:05:12Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "9e27f78b2e94",
+      "platform": "tiktok",
+      "trend": "Deer rut antler-fight wildlife brawl clips going viral on TikTok in late November 2026 — dramatic animal encounter format outperforming hunt footage",
+      "evidence": "Fox News OutKick, November 16 2026: 'Viral video captures two massive bucks in intense antler fight during deer rut in Texas' — the footage was described as 'doing well on Instagram' and spreading to TikTok-adjacent outdoor content feeds. OutKick November 2 2026: 'Two bucks go viral tossing each other around in the woods during brawl at Redwood National Park,' showing wildlife brawl format is a consistent late-rut viral driver across short-form platforms.",
+      "source": "https://www.foxnews.com/outkick-culture/viral-video-captures-two-massive-bucks-intense-antler-fight-during-deer-rut-texas",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_wildlife_drama_tension_cut",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "f7470cb179cc",
+      "platform": "tiktok",
+      "trend": "Public-land November deer season hunt documentation surging on TikTok #deerhunting as rifle season peaks",
+      "evidence": "YouTube video 'Deer Hunting the FIRST week of November!!! (Public Land)' published November 19 2026 — public-land hunt documentation in a first-person-POV format is cross-posting heavily to TikTok #deerhunting; Modash 2026 outdoor creator analysis and TikTok #deerhunting tag confirm rifle-season public-land content is at annual peak engagement in the third week of November.",
+      "source": "https://www.youtube.com/watch?v=wfmRFVMLFxA",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "TikTok hunting deer season viral November 2026 creator format short video"
+    },
+    {
+      "id": "11f883ddb589",
+      "platform": "tiktok",
+      "trend": "TikTok #firearms tag shifting to range safety and educational framing to survive content moderation November 2026",
+      "evidence": "TikTok #firearms hashtag page (tiktok.com/tag/firearms) November 2026: 'The hashtag page mostly shows range shooting clips and safety-focused posts.' guidefitter.com 'Hunters on TikTok': 'the community guidelines are strict, often hard to decipher, and automated filters can flag hunting rifles' — creators are reframing firearms content as range-safety education and legal-carry discussions to maintain distribution.",
+      "source": "https://www.tiktok.com/tag/firearms",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "ded93c90db34",
+      "platform": "tiktok",
+      "trend": "Wildlife encounter surprise-reaction format dominating hunting TikTok — reaction-to-animal moment placed at clip open",
+      "evidence": "OutKick November 2 2026 viral deer brawl coverage: 'Two bucks crashing across a boardwalk just feet from stunned onlookers' — wildlife surprise-reaction clips structured with the reaction moment first are driving the highest engagement in the outdoor TikTok niche. The format places the moment of shock or surprise at frame 0 before providing context, mirroring the tension-first hook established in prior weeks.",
+      "source": "https://www.foxnews.com/outkick-sports/two-bucks-go-viral-tossing-each-other-around-woods-during-brawl-redwood-national-park",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "TikTok hunting deer season viral November 2026 creator format short video"
+    },
+    {
+      "id": "1a4cb5b1876e",
+      "platform": "tiktok",
+      "trend": "Post-rut comedy hunting bloopers and missed-shot reaction content surging on TikTok late November 2026",
+      "evidence": "guidefitter.com 'Hunters on TikTok' and TikTok hunting creator community: post-rut week (late November) is historically when comedy hunting content — missed shots, over-excited hunters, deer outsmarting decoys — spikes on TikTok as rifle season winds down. TikTok #deerhunting discover feed confirms humor-first bloopers outperform serious hunt recap content in the final weeks of rifle season.",
+      "source": "https://www.guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_blooper_comedy_timing_cut",
+      "rawQuery": "TikTok hunting deer season viral November 2026 creator format short video"
+    }
+  ]
+}

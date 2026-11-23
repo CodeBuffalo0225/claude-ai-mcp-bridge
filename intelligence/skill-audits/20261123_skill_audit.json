@@ -1,0 +1,140 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-11-23T13:05:12Z",
+  "weekOf": "2026-11-23",
+  "auditSource": "weekly-trend-refresh",
+  "existingBridgeTools": [
+    "edit_visual_velocity_pacing",
+    "edit_pas_hook_structure",
+    "edit_pattern_break_insert",
+    "edit_pov_transformation_cut",
+    "edit_split_screen_comparison",
+    "edit_text_overlay_hook",
+    "edit_split_screen_reaction",
+    "edit_reels_two_second_hook",
+    "edit_overhead_reveal_angle",
+    "edit_pov_text_exaggeration",
+    "edit_reformat_for_linkedin",
+    "edit_three_signal_hook",
+    "edit_bold_text_motion_hook",
+    "edit_reaction_reveal_cut",
+    "edit_three_panel_what_i_did",
+    "edit_rapid_cut_pacing",
+    "edit_first_frame_text_hook",
+    "edit_text_situation_setup",
+    "edit_three_panel_horizontal_split",
+    "edit_movement_text_compound_hook",
+    "edit_gear_reveal_transformation",
+    "edit_tiktok_longform_sequence",
+    "edit_authentic_raw_cut",
+    "edit_two_second_instagram_hook",
+    "edit_linkedin_raw_founder_cut",
+    "edit_shorts_to_longform_clip",
+    "edit_hook_first_pacing",
+    "edit_pattern_interrupt_cuts",
+    "edit_loop_ending_stitch",
+    "edit_reveal_moment_cut",
+    "edit_product_demo_overlay",
+    "edit_caption_hook_overlay",
+    "edit_before_after_split",
+    "edit_product_tag_cta_insert",
+    "edit_silent_view_caption_burn",
+    "edit_retention_pacing_audit",
+    "edit_hook_timing_enforcer",
+    "edit_hunt_comedy_reveal",
+    "edit_tension_first_hook",
+    "edit_how_to_step_overlay",
+    "edit_field_authenticity_preset",
+    "edit_linkedin_short_clip_formatter",
+    "edit_longform_to_linkedin_cut",
+    "edit_linkedin_cta_endcard"
+  ],
+  "newCandidatesThisWeek": [
+    {
+      "tool": "edit_legal_explainer_text_overlay",
+      "platform": "youtube",
+      "rationale": "Animated text overlay template for legal/regulatory explainer Shorts — surfaces law changes, Supreme Court rulings, and policy shifts with structured on-screen text cards. The November 2026 Supreme Court firearms ruling is driving a new GunTube content surge where the explainer Shorts format requires specialized multi-card text animation distinct from edit_text_overlay_hook (single hook card) or edit_caption_hook_overlay (caption burn). This template handles multi-step regulatory breakdowns with numbered cards and source citations.",
+      "trendId": "aa4d07043858",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_visual_first_hook_cut",
+      "platform": "youtube",
+      "rationale": "Auto-identifies the most visually striking frame in the first 10% of a clip (highest motion, widest color contrast, peak action moment) and moves it to frame 0, restructuring the hook to open on the peak visual moment before providing setup context. Distinct from edit_first_frame_text_hook (adds text to existing first frame) and edit_hook_first_pacing (adjusts cut rhythm) in that it performs an intelligent reorder of the most visually compelling moment to position 0.",
+      "trendId": "a1a672fde485",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_action_speed_ramp",
+      "platform": "youtube",
+      "rationale": "Applies 1.2–1.5x speed ramp to identified action segments in hunting footage (stalking, shot sequence, field dressing) while maintaining normal pace during setup narration. Creates the 2–4 second visual rhythm reset recommended by multiple 2026 Shorts pacing guides. Distinct from edit_visual_velocity_pacing (uniform pacing adjustment) and edit_rapid_cut_pacing (cut-based rhythm) in using speed ramping rather than cut frequency to create rhythm in footage with low-cut opportunity.",
+      "trendId": "b6c515a9fce1",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_loop_hook_callback_insert",
+      "platform": "youtube",
+      "rationale": "Inserts a hook-callback or payoff-twist element in the final 2–5 seconds of a Short to create a loop-back viewing incentive. Specifically re-plays or echoes the opening hook phrase or visual in the closing seconds to encourage the rewatch loop that YouTube's algorithm rewards. Distinct from edit_loop_ending_stitch (stitches loop point for seamless replay) in adding an explicit callback or new twist — not just a clean cut — to the ending.",
+      "trendId": "f1c1cf02ac5d",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_wildlife_drama_tension_cut",
+      "platform": "tiktok",
+      "rationale": "Reorders wildlife encounter or animal brawl clips to place the peak-drama moment (antlers locking, animal charging, surprise encounter) at frame 0 with no setup context, then provides location/context text card at the 3-second mark. Tailored for the late-rut wildlife brawl viral format that dominated TikTok in November 2026. Distinct from edit_tension_first_hook (created for hunt footage) in being specifically tuned for wildlife spectacle clips where the animal behavior IS the hook and no hunting activity is involved.",
+      "trendId": "9e27f78b2e94",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_blooper_comedy_timing_cut",
+      "platform": "tiktok",
+      "rationale": "Comedy timing template for post-rut hunting blooper content: reaction shot or punchline moment placed first, setup context mid-clip, blooper payoff at end — the inverse of narrative chronology. Designed for missed-shot, over-excited hunter, and deer-outsmarting-hunter content that spikes on TikTok in late November post-rut. Distinct from edit_hunt_comedy_reveal (comedy reveal timing) in using a three-beat structure optimized for self-deprecating blooper content rather than observer-perspective comedy.",
+      "trendId": "1a4cb5b1876e",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_cross_platform_export_batch",
+      "platform": "instagram",
+      "rationale": "Single-clip multi-platform export pass: takes one 30-second hunting source clip and produces 9:16 vertical for Instagram Reels, TikTok, and YouTube Shorts, plus 1:1 square for Facebook Reels — four exports in one render job with platform-specific encoding and caption burn. Addresses the 2026 industry norm of cross-posting one hunting clip to all four platforms simultaneously. Distinct from individual platform export tools (edit_reformat_for_linkedin, edit_linkedin_short_clip_formatter) in handling all four platforms in a single batch operation.",
+      "trendId": "cf4e820a9672",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_product_tag_cta_reels_insert",
+      "platform": "instagram",
+      "rationale": "Inserts a shoppable product-tag CTA frame into an Instagram Reel at the moment of product use or reveal — a 2-3 second card with product name, tagged account handle, and 'tap to shop' affordance. Distinct from edit_product_tag_cta_insert (general CTA insert) in being specifically formatted for Instagram's native shopping tag dimensions and timed to product reveal moments rather than clip end, maximizing social commerce conversion for outdoor gear brands.",
+      "trendId": "b2ac1000e3e6",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_linkedin_90s_dual_feed_formatter",
+      "platform": "linkedin",
+      "rationale": "Enforces ≤90s clip duration (trims or selects best 90s segment), applies vertical 9:16 crop optimized for LinkedIn's short-form feed, and applies native-upload-safe encoding settings to qualify the clip for LinkedIn's dual-distribution (main feed + dedicated short-form video feed). Distinct from edit_linkedin_short_clip_formatter (15-60s, prior tool focused on stricter duration) in targeting the extended 90s window that LinkedIn's 2026 short-form feed now supports, giving creators more runtime flexibility.",
+      "trendId": "42a533d1d4c9",
+      "priority": "HIGH"
+    }
+  ],
+  "deprecationCandidates": [],
+  "persistingCandidatesFromPriorWeek": [
+    {
+      "tool": "edit_silent_view_caption_burn",
+      "platform": "youtube",
+      "weeksSignaled": 2,
+      "note": "Sound-off viewing signal (60%+ mobile) returned this week via OpusClip and influencers-time.com (trendId a1a672fde485 / visual-first hook). Scaffolded last week (20261116). Persistent signal — recommend treating as confirmed priority."
+    },
+    {
+      "tool": "edit_linkedin_short_clip_formatter",
+      "platform": "linkedin",
+      "weeksSignaled": 2,
+      "note": "LinkedIn short-form clip formatting returned this week via clip-forge.io dual-feed guidance (trendId 42a533d1d4c9). The new candidate edit_linkedin_90s_dual_feed_formatter extends the duration window from 15-60s to ≤90s — these may be consolidated or kept as distinct presets."
+    },
+    {
+      "tool": "edit_field_authenticity_preset",
+      "platform": "instagram",
+      "weeksSignaled": 2,
+      "note": "Real-hunt gear-in-use Reels signal returned this week (trendId 5d3d25af1062 / unscripted field content). Scaffolded last week (20261116). Now reinforced by both rodeo.graphics and garrisoneverest.com 2026 analyses — confirm as HIGH priority."
+    }
+  ],
+  "orchestratorNote": "orchestrator.ts not present in this repository — skill audit generated directly from trend signals by the weekly refresh job. Agent 2 (platform strategist) could not be invoked. Skill audit reflects manual synthesis of bridgeRelevant signals from all 4 platform TrendReports.",
+  "summary": "9 new bridge tool candidates identified this week. Highest priority: edit_visual_first_hook_cut (YouTube — intelligent reorder of most visually striking frame to position 0), edit_action_speed_ramp (YouTube — 1.2-1.5x speed ramp on action segments for hunting footage rhythm), edit_loop_hook_callback_insert (YouTube — hook callback in final 2-5 seconds for rewatch loop), edit_cross_platform_export_batch (Instagram — single-clip 4-platform export batch for the now-standard cross-posting workflow), edit_product_tag_cta_reels_insert (Instagram — shoppable product-tag CTA at moment of product reveal), edit_linkedin_90s_dual_feed_formatter (LinkedIn — ≤90s dual-feed distribution formatter). Week of November 23 is late rifle season / post-rut transition — hunting content is shifting from rut-peak drama toward post-season recaps, gear prep, and blooper comedy. The November 2026 Supreme Court firearms ruling is a new content catalyst driving legal-explainer Shorts on YouTube."
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "instagram",
+  "generatedAt": "2026-11-23T13:05:12Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "5d3d25af1062",
+      "platform": "instagram",
+      "trend": "Unscripted real-hunt gear-in-use Reels outperforming polished studio brand films for outdoor brands November 2026",
+      "evidence": "rodeo.graphics 'Complete Marketing Strategy for Hunting & Outdoor Brands 2026': 'a separate analysis argues that Reels built around real, unscripted use tend to beat polished brand films, because viewers read them as evidence rather than persuasion.' garrisoneverest.com 'Outdoor Brand Marketing Predictions 2026' and roosmith.com 'Current State of Outdoor Industry Marketing' both confirm authenticity-driven field content outperforms studio production for hunting audiences.",
+      "source": "https://rodeo.graphics/marketing-strategy-for-hunting-outdoor-brands/",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "ac226827ae7a",
+      "platform": "instagram",
+      "trend": "Hunting season calendar tie-ins — rut, rifle season, archery close — driving completion rate on Instagram Reels",
+      "evidence": "deercampdigital.com 'How to Use Instagram Reels to Promote Hunting Gear': 'outdoor content benefits because viewers want to see whether the catch lands or the gear holds up'; the article recommends tying content to hunting seasons and events to keep Reels relevant and boost completion rate. popfly.com 'Outdoor Industry Digital Marketing Insights 2026' confirms seasonality as the top algorithm-friendly lever for hunting Reels in November.",
+      "source": "https://deercampdigital.com/promote-hunting-gear-instagram-reels/",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "Instagram Reels outdoor brand hunting strategy content 2026 engagement format"
+    },
+    {
+      "id": "e9d4d2ae4aef",
+      "platform": "instagram",
+      "trend": "Practical how-to micro-Reels (optics choice, hunting blind tips, camo layering) top-performing format for hunting gear brands November 2026",
+      "evidence": "deercampdigital.com 'Social Media Tactics Outdoor Brand Influencers Swear By': 'Gear brands are advised to make practical how-to clips, such as choosing binoculars or using blinds.' influencers-time.com 'Reels and Carousels: Outdoor Brand Format Playbook' and dashsocial.com 'Peak Instagram Feeds From Top Outdoor Brands' both confirm utility how-to micro-Reels drive stronger engagement than lifestyle content for purchase-consideration hunting audiences.",
+      "source": "https://deercampdigital.com/social-media-tactics-outdoor-brand-influencers-swear-by/",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "Instagram Reels outdoor brand hunting strategy content 2026 engagement format"
+    },
+    {
+      "id": "cf4e820a9672",
+      "platform": "instagram",
+      "trend": "Single 30-second hunting clip cross-posted to Instagram Reels, TikTok, YouTube Shorts, and Facebook Reels as standard workflow November 2026",
+      "evidence": "popfly.com 'Outdoor Industry Digital Marketing Insights 2026': 'One influencer-focused source notes that a single 30-second hunting clip can run on Instagram, TikTok, YouTube Shorts, and Facebook reels.' This cross-platform atomization workflow is now described as standard practice for outdoor brand creators, reducing per-platform production cost and amplifying total reach from a single shoot.",
+      "source": "https://www.popfly.com/post/outdoor-industry-digital-marketing-social-media-2025",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_cross_platform_export_batch",
+      "rawQuery": "Instagram Reels outdoor brand hunting strategy content 2026 engagement format"
+    },
+    {
+      "id": "b2ac1000e3e6",
+      "platform": "instagram",
+      "trend": "Shoppable product tags in hunting gear Reels growing — Instagram social commerce expanding for outdoor brands November 2026",
+      "evidence": "garrisoneverest.com 'Outdoor Brand Marketing Predictions and Digital Strategies for 2026': 'Social commerce is a recurring theme, where viewers can tap a tagged tent or jacket in a camping photo to see product details or buy.' socialmon.ai '62 Outdoor adventure company Instagram post ideas' confirms product-tagging in Reels as a growing conversion lever for outdoor brands. Corroborated by kellybrandmanagement.com 2026 outdoor social media trends report.",
+      "source": "https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/",
+      "firstSeen": "2026-11-23T13:05:12Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_product_tag_cta_reels_insert",
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}
