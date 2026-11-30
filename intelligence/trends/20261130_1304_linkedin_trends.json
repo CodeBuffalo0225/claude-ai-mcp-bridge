@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "linkedin",
+  "generatedAt": "2026-11-30T13:04:58Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "a8ff7b60b144",
+      "platform": "linkedin",
+      "trend": "Native LinkedIn video outperforms linked video for outdoor and small-business brands — direct upload signals keep content in-feed with no click-away friction",
+      "evidence": "B2The7 LinkedIn Trends for Small Businesses 2026 guide states: 'Native video, meaning video uploaded directly to LinkedIn rather than linked from YouTube, consistently outperforms linked video. Short, direct, no production overhead required.' Native upload keeps viewers inside the LinkedIn feed, improving completion and share signals.",
+      "source": "https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_linkedin_native_export_format",
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "bfc2c5f0ad77",
+      "platform": "linkedin",
+      "trend": "Under-15-second LinkedIn clips drive highest engagement — B2B outdoor brands shortening video content to quick gear demos and founder tips in 2026",
+      "evidence": "Kihanmarketing Social Media Trends 2026 for Small Businesses states: 'videos under 15 seconds drive higher engagement on LinkedIn.' July 2026 blog mean.ceo Short-Form Video Marketing Trends corroborates LinkedIn short video as 'a serious B2B channel' for 2026. Outdoor brands should aim for 10–15 second product highlight clips.",
+      "source": "https://kihanmarketing.com/social-media-trends-small-business-2026/",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "29c413854fa2",
+      "platform": "linkedin",
+      "trend": "34% year-over-year LinkedIn video engagement jump in 2026 — outdoor brands and small businesses seeing platform-level tailwind for short-form creator content",
+      "evidence": "B2The7 LinkedIn Trends for Small Businesses 2026 cites: 'LinkedIn saw a 34% jump in video engagement compared to last year.' Corroborated by Slateteams Social Media Trends 2026 and IQfluence influencer-marketing trends noting LinkedIn video momentum. This YoY growth signals a first-mover opportunity for outdoor brands entering LinkedIn video.",
+      "source": "https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "cee393972871",
+      "platform": "linkedin",
+      "trend": "Founder-led personal profile strategy for outdoor SMBs — posting from personal profiles with company-page links outperforming brand-only accounts for authenticity",
+      "evidence": "B2The7 LinkedIn guide states: 'For a small business owner who is the face of the business, posting from your personal profile and linking back to your company page is a far more effective strategy than leading with the company page.' Outdoor brands and hunting-gear SMBs benefit from founder-as-face content on LinkedIn where multi-image posts hit 6.6% engagement vs 5.6% for video.",
+      "source": "https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "6847e4c34129",
+      "platform": "linkedin",
+      "trend": "Anti-polish authenticity signal — LinkedIn audiences in 2026 showing strong resistance to produced-for-marketing content; raw field footage and unscripted creator moments outperforming",
+      "evidence": "Garrison Everest Outdoor Brand Marketing 2026 Predictions states audiences have 'developed a strong immune response to content that feels produced-for-marketing.' Corroborated by Kihanmarketing small-business guide: 'Authenticity is a recurring theme' in 2026 LinkedIn strategy. Unscripted field footage and candid outdoor moments perform above polished brand advertising.",
+      "source": "https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    }
+  ]
+}

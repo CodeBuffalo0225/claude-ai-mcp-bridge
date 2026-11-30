@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "tiktok",
+  "generatedAt": "2026-11-30T13:04:58Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "fe0288104dfd",
+      "platform": "tiktok",
+      "trend": "Bowhunting deer-season highlight reels dominating #tiktokhunters with 1.4M–3.3M view clips in late November 2026 peak rut season",
+      "evidence": "Modash November 2026 rankings of top American outdoor TikTokers show a bow-related clip reaching approximately 1.4M views and another at approximately 3.3M, both during the late-fall rut window. Hashtag #tiktokhunters shows active deer-season content volume.",
+      "source": "https://www.modash.io/find-influencers/tiktok/united-states/outdoor",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_highlight_reel_fast_cut",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "c0032cbd4633",
+      "platform": "tiktok",
+      "trend": "Pre-hunt gear-check and scouting prep videos trending — season-countdown format with safety tips and equipment walk-throughs performing across hunting TikTok",
+      "evidence": "TikTok discover page 'Hunting Season Coming Up' surfaces gear-check, scouting, and safety-reminder clips posted about a month before the rut window. The countdown-to-season format with equipment walk-throughs is a recurring structure for hunting TikTok in fall 2026.",
+      "source": "https://www.tiktok.com/discover/hunting-season-coming-up",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_gear_showcase_b_roll",
+      "rawQuery": "TikTok hunting deer season content creator trends November 2026 short video"
+    },
+    {
+      "id": "94fb10dba994",
+      "platform": "tiktok",
+      "trend": "Women-in-hunting community content rising — #womenofhunting and female bowhunter clips building niche sub-community on TikTok during deer season 2026",
+      "evidence": "Third-party aggregator hooked.so lists 'Viral Fishing & Hunting Videos on TikTok 2026' with #womenofhunting as a rising tag in the November 2026 deer season window. Female bowhunting and new-hunter onboarding content is surfacing as a distinct sub-community alongside mainstream hunting TikTok.",
+      "source": "https://www.hooked.so/viral-videos/tiktok/fishing_hunting",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "TikTok hunting deer season content creator trends November 2026 short video"
+    },
+    {
+      "id": "5e6962028d5c",
+      "platform": "tiktok",
+      "trend": "Hunting-dog feature clips gaining traction — dog-hunting sub-community including retriever and hound footage referenced in 2026 deer-hunting public forum coverage",
+      "evidence": "TikTok hashtag #tiktokhunters and aggregator listings reference a 2026 public forum on deer hunting with dogs, with associated creator videos showing retriever and hound content as a sub-community. Dog-hunting clips represent a distinct format with dedicated audience overlap.",
+      "source": "https://www.tiktok.com/tag/tiktokhunters",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_animal_action_reaction_cut",
+      "rawQuery": "TikTok hunting deer season content creator trends November 2026 short video"
+    },
+    {
+      "id": "d1615ae6b833",
+      "platform": "tiktok",
+      "trend": "Trending-audio hop strategy — hunting creators riding platform-wide trending sounds by overlaying rut footage and field clips boosting non-follower discovery",
+      "evidence": "TikTok hashtag pages for #huntingtiktok and #tiktokhunter show creators explicitly tagging videos as 'hopping on the trend' with buck and deer videos while using trending audio. This strategy for leveraging sound trends to extend reach beyond the hunting sub-community is active in fall 2026.",
+      "source": "https://www.tiktok.com/tag/tiktokhunter",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_audio_sync_beat_cut",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    }
+  ]
+}

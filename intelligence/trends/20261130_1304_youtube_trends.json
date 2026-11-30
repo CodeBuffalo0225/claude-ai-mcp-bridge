@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "youtube",
+  "generatedAt": "2026-11-30T13:04:58Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "a1288a3669e9",
+      "platform": "youtube",
+      "trend": "Air-rifle hunting Shorts surge — #airgunhunting clips driving engagement among pest-control and small-game hunting creators in late November 2026",
+      "evidence": "YouTube search surfaces a Short tagged #airgunhunting and #viralvideo posted approximately six weeks ago, titled 'Air rifle hunting pet hen', with active hashtag indicating ongoing creator volume in the niche. Multiple air-rifle hunting Shorts appear in search results with #trending tags.",
+      "source": "https://www.youtube.com/shorts/J_bei_OoKec",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_action_highlight_cut",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "35d3e10f967f",
+      "platform": "youtube",
+      "trend": "Gunfluencer influence milestone — social media influencers drove 1–1.5 million firearms sales in 2025 signaling audience trust in authentic creator endorsement",
+      "evidence": "A Current Affairs piece citing an Oregon State University estimate states: 'social media influencers drove 1 to 1.5 million firearms sales in 2025' and that 'top gun creators have accumulated billions of YouTube views.' This signals creator-authority content (reviews, field tests) as a high-conversion format for firearms YouTube.",
+      "source": "https://currentaffairs.org/news/how-corporations-sell-the-fantasy-of-war",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "c006429d1fb3",
+      "platform": "youtube",
+      "trend": "Long-range hunting debate format — controversy Shorts asking viewers opinions on the long-range hunting fad generating high comment velocity",
+      "evidence": "A YouTube Short titled 'What Are Your Thoughts on The Long Range Hunting Fad?' tagged #nolowballers #gunbroker #shorts #firearms directly invites viewer opinion, a high-comment-velocity format. Controversy and hot-take framing on ethics/skills debates is an established driver of comment engagement on firearms Shorts.",
+      "source": "https://www.youtube.com/shorts/GBttbGa9vHc",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "a3ede4cd8b54",
+      "platform": "youtube",
+      "trend": "Question-style educational hook — \"Can hunters hunt birds with bullets?\" format drives clicks by posing a surprising legal or ethical question in the thumbnail",
+      "evidence": "A Short tagged #viral and #hunter posted approximately eight days ago is titled 'Can hunters hunt birds with bullets?' — a question-hook format that surfaces audience curiosity about legality and ethics. Classified as a question-style viral hook rather than an established trend.",
+      "source": "https://www.youtube.com/shorts/cs5CBARJ9vY",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_question_hook_text_overlay",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "4c2a0f0b0cc2",
+      "platform": "youtube",
+      "trend": "Hunting-rifle industry trend breakdown Short — single creator asks viewers to identify the biggest trend in hunting rifles, turning product curiosity into engagement bait",
+      "evidence": "A YouTube Short titled 'Biggest Trend in the Hunting Rifle Industry' from a rifle-maker channel was posted approximately three months ago and remains surfaced in trend searches, indicating sustained shelf life for industry-trend breakdown Shorts in the firearms category.",
+      "source": "https://www.youtube.com/shorts/NjjNwI2xbXI",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}

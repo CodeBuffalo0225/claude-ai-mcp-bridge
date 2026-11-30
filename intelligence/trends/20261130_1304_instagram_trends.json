@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "instagram",
+  "generatedAt": "2026-11-30T13:04:58Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "08357414bb60",
+      "platform": "instagram",
+      "trend": "Instagram April 2026 originality expansion — platform extended original-content rules to photos and carousels penalising reposts, rewarding hunting creators who shoot their own footage",
+      "evidence": "Emplifi reports: 'Instagram extended its originality rules to photos and carousels in April 2026, and that accounts mostly reposting content they didn't make are excluded from recommendations. Accounts that mostly post content they didn't create, or didn't meaningfully edit, are no longer shown where Instagram recommends content.' Original field footage is now a distribution requirement.",
+      "source": "https://emplifi.io/resources/blog/ways-you-can-beat-the-instagram-algorithm/",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "Instagram Reels hunting outdoor content creator strategy algorithm November 2026"
+    },
+    {
+      "id": "8afa64789653",
+      "platform": "instagram",
+      "trend": "Shares now top Reels ranking signal — Meta 2026 algorithm shift places shares above watch time for Reels distribution, pushing hunting creators toward share-worthy moment edits",
+      "evidence": "Alpn.ai outdoor-business algorithm guide states: 'Meta has reorganized how it weighs engagement signals, and shares now sit at the top of the hierarchy for Reels.' Corroborated by SocialPilot's September 2026 Reels algorithm breakdown. Hunting creators should optimize for the moment a viewer would send the clip to a hunting buddy.",
+      "source": "https://www.alpn.ai/blog/social-media-algorithms-work-2026-outdoor-businesses-need/",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_share_bait_moment_highlight",
+      "rawQuery": "Instagram Reels hunting outdoor content creator strategy algorithm November 2026"
+    },
+    {
+      "id": "caa84e063a5d",
+      "platform": "instagram",
+      "trend": "Trial Reels feature adoption — hunting and outdoor creators using Trial Reels to test field footage with non-follower audiences before committing to their main feed",
+      "evidence": "Alpn.ai Instagram strategy for outdoor businesses recommends: 'Trial Reels, which let creators test content with non-followers before showing it to their audience.' This feature enables hunting creators to A/B test hook styles on rut footage without risking main-feed algorithm signals.",
+      "source": "https://www.alpn.ai/blog/instagram-strategy-outdoor-businesses-reels-stories/",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "Instagram Reels hunting outdoor content creator strategy algorithm November 2026"
+    },
+    {
+      "id": "4e91cdd3a636",
+      "platform": "instagram",
+      "trend": "Non-follower majority reach — over 50% of Reels views now come from non-followers, making discoverability hooks in first 1–2 seconds critical for hunting content growth",
+      "evidence": "Alpn.ai outdoor-business guide cites: 'over half of all Reels views come from people who don't follow the account.' Corroborated by Kofluence 2026 algorithm guide listing completion rate and replay rate as top Reels ranking signals. Hunting Reels must hook cold viewers unfamiliar with the creator.",
+      "source": "https://www.alpn.ai/blog/instagram-strategy-outdoor-businesses-reels-stories/",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_visual_first_hook_cut",
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "c0cd8e0182bb",
+      "platform": "instagram",
+      "trend": "Sub-90-second Reels with visual hook captions — outdoor businesses advised to keep Reels under 90 seconds and add caption-based share prompts per November 2026 algorithm guidance",
+      "evidence": "Alpn.ai Instagram strategy guide for outdoor businesses: 'recommends shorter Reels, under 90 seconds, with captions that prompt sharing.' ManyChat confirms watch time and engagement as top signals. The combination of concise editing with explicit share-prompting captions is the dominant November 2026 format recommendation for outdoor Reels.",
+      "source": "https://manychat.com/blog/instagram-reel-algorithm/",
+      "firstSeen": "2026-11-30T13:04:58Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "Instagram Reels hunting outdoor content creator strategy algorithm November 2026"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-11-30T13:04:58Z",
+  "weekOf": "2026-11-30",
+  "auditSource": "weekly-trend-refresh",
+  "existingBridgeTools": [
+    "edit_visual_velocity_pacing",
+    "edit_pas_hook_structure",
+    "edit_pattern_break_insert",
+    "edit_pov_transformation_cut",
+    "edit_split_screen_comparison",
+    "edit_text_overlay_hook",
+    "edit_split_screen_reaction",
+    "edit_reels_two_second_hook",
+    "edit_overhead_reveal_angle",
+    "edit_pov_text_exaggeration",
+    "edit_reformat_for_linkedin",
+    "edit_three_signal_hook",
+    "edit_bold_text_motion_hook",
+    "edit_reaction_reveal_cut",
+    "edit_three_panel_what_i_did",
+    "edit_rapid_cut_pacing",
+    "edit_first_frame_text_hook",
+    "edit_text_situation_setup",
+    "edit_three_panel_horizontal_split",
+    "edit_movement_text_compound_hook",
+    "edit_gear_reveal_transformation",
+    "edit_tiktok_longform_sequence",
+    "edit_authentic_raw_cut",
+    "edit_two_second_instagram_hook",
+    "edit_linkedin_raw_founder_cut",
+    "edit_shorts_to_longform_clip",
+    "edit_hook_first_pacing",
+    "edit_pattern_interrupt_cuts",
+    "edit_loop_ending_stitch",
+    "edit_reveal_moment_cut",
+    "edit_product_demo_overlay",
+    "edit_caption_hook_overlay",
+    "edit_before_after_split",
+    "edit_product_tag_cta_insert",
+    "edit_silent_view_caption_burn",
+    "edit_retention_pacing_audit",
+    "edit_hook_timing_enforcer",
+    "edit_hunt_comedy_reveal",
+    "edit_tension_first_hook",
+    "edit_how_to_step_overlay",
+    "edit_field_authenticity_preset",
+    "edit_linkedin_short_clip_formatter",
+    "edit_longform_to_linkedin_cut",
+    "edit_linkedin_cta_endcard",
+    "edit_legal_explainer_text_overlay",
+    "edit_visual_first_hook_cut",
+    "edit_action_speed_ramp",
+    "edit_loop_hook_callback_insert",
+    "edit_wildlife_drama_tension_cut",
+    "edit_blooper_comedy_timing_cut",
+    "edit_cross_platform_export_batch",
+    "edit_product_tag_cta_reels_insert",
+    "edit_linkedin_90s_dual_feed_formatter"
+  ],
+  "newCandidatesThisWeek": [
+    {
+      "tool": "edit_action_highlight_cut",
+      "platform": "youtube",
+      "rationale": "Automatically identifies peak-action frames in air-rifle hunting and small-game clips — the shot moment, animal contact, or retrieval — and assembles a highlight cut placing those frames at 0-second, 50%, and final-beat positions. Distinct from edit_action_speed_ramp (applies speed ramping across action segments) and edit_highlight_reel_fast_cut (a TikTok-specific reel assembly tool) in being a targeted single-clip action-frame selector for Shorts, optimized for the 6–15 second air-rifle hunting clip format surfacing this week.",
+      "trendId": "a1288a3669e9",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_question_hook_text_overlay",
+      "platform": "youtube",
+      "rationale": "Renders a question-format text overlay in the first 1.5 seconds of a Short — large bold question text centered on frame with no competing visual element — then clears to the underlying footage at 1.5s. Covers the 'Can hunters hunt birds with bullets?' and 'What Are Your Thoughts on the Long Range Hunting Fad?' formats that drive click-curiosity via legal/ethical question framing. Distinct from edit_text_overlay_hook (hook statement overlay) and edit_how_to_step_overlay (instructional step cards) in being specifically formatted for the interrogative question-as-hook structure.",
+      "trendId": "a3ede4cd8b54",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_highlight_reel_fast_cut",
+      "platform": "tiktok",
+      "rationale": "Assembles a fast-cut highlight reel from a longer hunting session — selects the top 5–8 peak-action moments (shot, stalk reveal, reaction) and stitches them with ≤0.5s transitions at a 1–2 second rhythm. Specifically designed for the bowhunting reel format that produced 1.4M–3.3M view TikToks in the November 2026 rut window. Distinct from edit_rapid_cut_pacing (adjusts existing cut frequency in a clip) and edit_action_highlight_cut (single-clip YouTube Short selector) in building a multi-moment compilation from a session's raw footage.",
+      "trendId": "fe0288104dfd",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_gear_showcase_b_roll",
+      "platform": "tiktok",
+      "rationale": "Inserts a structured B-roll sequence of gear items — 1–2 seconds per item with animated name label — into a hunting prep or walk-and-talk video at the designated 'gear check' segment. Covers the season-countdown gear-check format trending on hunting TikTok in November 2026. Distinct from edit_gear_reveal_transformation (a before/after gear transformation reveal) and edit_product_demo_overlay (single product demo with CTA) in being a multi-item B-roll rotation for equipment walk-throughs.",
+      "trendId": "c0032cbd4633",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_animal_action_reaction_cut",
+      "platform": "tiktok",
+      "rationale": "Pairs an animal action clip (retriever fetch, hound pursuit, flushed bird) with a creator reaction shot in a 50/50 vertical split or sequential cut, placing animal action first to hook cold viewers. Covers the hunting-dog sub-community content format surfacing on TikTok during deer season 2026. Distinct from edit_split_screen_reaction (creator-to-creator split-screen) in being specifically tuned for animal-behavior/creator-reaction pairing with appropriate aspect ratio handling for footage of different orientations.",
+      "trendId": "5e6962028d5c",
+      "priority": "LOW"
+    },
+    {
+      "tool": "edit_audio_sync_beat_cut",
+      "platform": "tiktok",
+      "rationale": "Detects the beat grid of a provided trending audio track and auto-aligns clip cuts to downbeats, repositioning existing cuts by up to ±0.3s to land on musical hits. Enables hunting creators to hop trending platform audio by making their field footage feel native to the sound rather than arbitrary. Distinct from edit_hook_timing_enforcer (enforces hook timing against clock, not beat) and edit_retention_pacing_audit (pacing audit tool) in performing beat-locked cut alignment to a specific audio track.",
+      "trendId": "d1615ae6b833",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_share_bait_moment_highlight",
+      "platform": "instagram",
+      "rationale": "Identifies the single highest-shareability moment in a hunting Reel — defined as the most surprising, emotional, or laugh-inducing frame — amplifies it with a 1.5× slow-mo and optional caption prompt ('Send this to your hunting buddy'), and repositions it to the 60–70% mark of the clip to maximize share-trigger timing. Directly addresses the Meta 2026 algorithm shift placing shares as the top Reels ranking signal. Distinct from edit_product_tag_cta_reels_insert (product shopping CTA) and edit_caption_hook_overlay (opening caption) in being a mid-clip share-trigger amplification rather than a CTA card or opening hook.",
+      "trendId": "8afa64789653",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_linkedin_native_export_format",
+      "platform": "linkedin",
+      "rationale": "Exports a clip in LinkedIn-native upload specs: H.264, 9:16, ≤200MB, ≤15 minutes, with no linked-platform watermarks, metadata stripped of YouTube/TikTok origin tags, and optional burnt-in captions for silent autoplay. Addresses the 2026 guidance that native LinkedIn video upload consistently outperforms linked video by keeping viewers in-feed. Distinct from edit_reformat_for_linkedin (reformats aspect ratio and overlay) and edit_linkedin_short_clip_formatter (≤60s duration) in being an encoding/metadata export pass for native-upload compliance rather than an edit transform.",
+      "trendId": "a8ff7b60b144",
+      "priority": "HIGH"
+    }
+  ],
+  "deprecationCandidates": [],
+  "persistingCandidatesFromPriorWeek": [
+    {
+      "tool": "edit_visual_first_hook_cut",
+      "platform": "youtube",
+      "weeksSignaled": 2,
+      "note": "New candidate last week (20261123, trendId a1a672fde485). Returned this week via Instagram non-follower majority reach signal (trendId 4e91cdd3a636) — over 50% of Reels views from non-followers requires the same visual-first cold-hook logic. Signal now spans YouTube Shorts and Instagram Reels. Promote to scaffolding priority."
+    },
+    {
+      "tool": "edit_field_authenticity_preset",
+      "platform": "instagram",
+      "weeksSignaled": 3,
+      "note": "Third consecutive week signaled. Returned via LinkedIn anti-polish authenticity signal (trendId 6847e4c34129): 'audiences have developed a strong immune response to content that feels produced-for-marketing.' Also maps to Instagram originality expansion (trendId 08357414bb60) rewarding original footage. Cross-platform confirmation — confirm as HIGH priority and schedule scaffold."
+    },
+    {
+      "tool": "edit_linkedin_short_clip_formatter",
+      "platform": "linkedin",
+      "weeksSignaled": 3,
+      "note": "Third consecutive week signaled. Returned via LinkedIn under-15-second engagement signal (trendId bfc2c5f0ad77). The new candidate edit_linkedin_native_export_format covers encoding/metadata export; edit_linkedin_short_clip_formatter covers the ≤15s duration trim and format crop. These two tools are complementary — recommend keeping both as a pipeline pair (formatter → native export)."
+    }
+  ],
+  "orchestratorNote": "orchestrator.ts not present in this repository — skill audit generated directly from bridgeRelevant signals in the 4 platform TrendReports by the weekly refresh job. Agent 2 (platform strategist) could not be invoked. Platform rules regeneration step skipped.",
+  "summary": "8 new bridge tool candidates identified this week. High priority: edit_highlight_reel_fast_cut (TikTok — multi-moment bowhunting compilation from raw session footage), edit_audio_sync_beat_cut (TikTok — beat-locked cut alignment for trending audio hopping), edit_share_bait_moment_highlight (Instagram — mid-clip share-trigger amplification for Meta's new shares-first algorithm), edit_linkedin_native_export_format (LinkedIn — encoding/metadata pass for native-upload compliance). Three tools persisting for a third week signal strong demand: edit_field_authenticity_preset, edit_linkedin_short_clip_formatter. Week of November 30 is post-rut late season — hunting content shifts toward late-season tactics, Thanksgiving hunt recaps, and gear wrap-ups. The 34% YoY LinkedIn video engagement jump is a first-mover signal for outdoor brands to establish a LinkedIn short-form presence before the channel becomes crowded."
+}

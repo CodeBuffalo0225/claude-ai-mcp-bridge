@@ -1,0 +1,126 @@
+CutPilot Weekly Trend Digest — 2026-11-30
+Generated: 2026-11-30T13:04:58Z
+Niche: Hunting / Outdoors / Firearms / Outdoor Lifestyle
+
+================================================================================
+YOUTUBE
+================================================================================
+
+• Air-rifle hunting Shorts surge — #airgunhunting clips driving engagement
+  Evidence: YouTube Short tagged #airgunhunting and #viralvideo posted ~6 weeks ago ('Air rifle hunting pet hen') surfacing alongside other air-rifle hunting clips with #trending.
+  Source: https://www.youtube.com/shorts/J_bei_OoKec
+  Bridge candidate: edit_action_highlight_cut
+
+• Gunfluencer influence milestone — influencers drove 1–1.5M firearms sales in 2025
+  Evidence: Oregon State University estimate cited in Current Affairs: 'social media influencers drove 1 to 1.5 million firearms sales in 2025' and 'top gun creators have accumulated billions of YouTube views.'
+  Source: https://currentaffairs.org/news/how-corporations-sell-the-fantasy-of-war
+
+• Long-range hunting debate format — controversy Shorts on the long-range hunting fad
+  Evidence: YouTube Short 'What Are Your Thoughts on The Long Range Hunting Fad?' tagged #nolowballers #gunbroker #shorts #firearms directly invites viewer opinion.
+  Source: https://www.youtube.com/shorts/GBttbGa9vHc
+
+• Question-style educational hook — 'Can hunters hunt birds with bullets?' format
+  Evidence: Short tagged #viral and #hunter posted ~8 days ago uses question-hook format probing legality and ethics.
+  Source: https://www.youtube.com/shorts/cs5CBARJ9vY
+  Bridge candidate: edit_question_hook_text_overlay
+
+• Hunting-rifle industry trend breakdown Short — creator asks viewers biggest trend in hunting rifles
+  Evidence: YouTube Short 'Biggest Trend in the Hunting Rifle Industry' from rifle-maker channel posted ~3 months ago remains surfaced in trend searches.
+  Source: https://www.youtube.com/shorts/NjjNwI2xbXI
+
+================================================================================
+TIKTOK
+================================================================================
+
+• Bowhunting deer-season highlight reels — #tiktokhunters with 1.4M–3.3M view clips in peak rut
+  Evidence: Modash November 2026 rankings show bow-related TikTok clips hitting 1.4M and 3.3M views during the late-fall rut window.
+  Source: https://www.modash.io/find-influencers/tiktok/united-states/outdoor
+  Bridge candidate: edit_highlight_reel_fast_cut
+
+• Pre-hunt gear-check and scouting prep videos trending — season-countdown format
+  Evidence: TikTok discover page 'Hunting Season Coming Up' surfaces gear-check, scouting, and safety-reminder clips in the month before rut season.
+  Source: https://www.tiktok.com/discover/hunting-season-coming-up
+  Bridge candidate: edit_gear_showcase_b_roll
+
+• Women-in-hunting community content rising — #womenofhunting during deer season 2026
+  Evidence: Hooked.so viral hunting TikTok 2026 aggregator lists #womenofhunting as a rising tag in the November 2026 deer-season window.
+  Source: https://www.hooked.so/viral-videos/tiktok/fishing_hunting
+
+• Hunting-dog feature clips gaining traction — retriever and hound footage sub-community
+  Evidence: TikTok #tiktokhunters hashtag page references a 2026 public forum on deer hunting with dogs alongside associated creator dog-hunt videos.
+  Source: https://www.tiktok.com/tag/tiktokhunters
+  Bridge candidate: edit_animal_action_reaction_cut
+
+• Trending-audio hop strategy — hunting creators riding platform-wide sounds with rut footage
+  Evidence: TikTok hashtag pages for #huntingtiktok show creators tagging videos as 'hopping on the trend' by overlaying deer footage with trending platform audio.
+  Source: https://www.tiktok.com/tag/tiktokhunter
+  Bridge candidate: edit_audio_sync_beat_cut
+
+================================================================================
+INSTAGRAM
+================================================================================
+
+• Instagram April 2026 originality expansion — reposts excluded from recommendations
+  Evidence: Emplifi: 'Accounts that mostly post content they didn't create, or didn't meaningfully edit, are no longer shown where Instagram recommends content.'
+  Source: https://emplifi.io/resources/blog/ways-you-can-beat-the-instagram-algorithm/
+
+• Shares now top Reels ranking signal — Meta 2026 algorithm shift
+  Evidence: Alpn.ai outdoor-business guide: 'Meta has reorganized how it weighs engagement signals, and shares now sit at the top of the hierarchy for Reels.' Corroborated by SocialPilot September 2026.
+  Source: https://www.alpn.ai/blog/social-media-algorithms-work-2026-outdoor-businesses-need/
+  Bridge candidate: edit_share_bait_moment_highlight
+
+• Trial Reels feature adoption — hunting creators testing field footage with non-followers
+  Evidence: Alpn.ai Instagram outdoor-business strategy: 'Trial Reels, which let creators test content with non-followers before showing it to their audience.'
+  Source: https://www.alpn.ai/blog/instagram-strategy-outdoor-businesses-reels-stories/
+
+• Non-follower majority reach — over 50% of Reels views from people who don't follow
+  Evidence: Alpn.ai: 'over half of all Reels views come from people who don't follow the account.' Corroborated by Kofluence 2026 algorithm guide.
+  Source: https://www.alpn.ai/blog/instagram-strategy-outdoor-businesses-reels-stories/
+  Bridge candidate: edit_visual_first_hook_cut
+
+• Sub-90-second Reels with visual hook captions — dominant November 2026 format recommendation
+  Evidence: Alpn.ai: 'recommends shorter Reels, under 90 seconds, with captions that prompt sharing.' Corroborated by ManyChat Reels algorithm guide.
+  Source: https://manychat.com/blog/instagram-reel-algorithm/
+
+================================================================================
+LINKEDIN
+================================================================================
+
+• Native LinkedIn video outperforms linked video for outdoor and small-business brands
+  Evidence: B2The7 LinkedIn Trends 2026: 'Native video uploaded directly to LinkedIn rather than linked from YouTube, consistently outperforms linked video.'
+  Source: https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026
+  Bridge candidate: edit_linkedin_native_export_format
+
+• Under-15-second LinkedIn clips drive highest engagement
+  Evidence: Kihanmarketing Social Media Trends 2026: 'videos under 15 seconds drive higher engagement on LinkedIn.' Corroborated by mean.ceo July 2026 short-form video trends blog.
+  Source: https://kihanmarketing.com/social-media-trends-small-business-2026/
+
+• 34% year-over-year LinkedIn video engagement jump in 2026
+  Evidence: B2The7: 'LinkedIn saw a 34% jump in video engagement compared to last year.' Corroborated by Slateteams and IQfluence 2026 social-media trend guides.
+  Source: https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026
+
+• Founder-led personal profile strategy for outdoor SMBs
+  Evidence: B2The7: 'posting from your personal profile and linking back to your company page is a far more effective strategy than leading with the company page.'
+  Source: https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026
+
+• Anti-polish authenticity signal — raw field footage outperforming produced-for-marketing content
+  Evidence: Garrison Everest Outdoor Brand Marketing 2026: audiences have 'developed a strong immune response to content that feels produced-for-marketing.' Corroborated by Kihanmarketing 2026 small-business guide.
+  Source: https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/
+
+================================================================================
+BRIDGE TOOL CANDIDATES (bridgeRelevant=true signals)
+================================================================================
+
+edit_action_highlight_cut        — YouTube: air-rifle hunting action Shorts
+edit_question_hook_text_overlay  — YouTube: question-style educational hook format
+edit_highlight_reel_fast_cut     — TikTok: bowhunting reel highlight cuts
+edit_gear_showcase_b_roll        — TikTok: gear-check/prep video B-roll inserts
+edit_animal_action_reaction_cut  — TikTok: hunting-dog reaction/action cuts
+edit_audio_sync_beat_cut         — TikTok: beat-synced audio hop edits
+edit_share_bait_moment_highlight — Instagram: share-optimised moment highlight
+edit_visual_first_hook_cut       — Instagram: non-follower cold-viewer hook cut
+edit_linkedin_native_export_format — LinkedIn: native-upload format export
+
+================================================================================
+END OF DIGEST
+================================================================================
