@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "youtube",
+  "generatedAt": "2026-12-07T13:03:40Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "7107236c29ff",
+      "platform": "youtube",
+      "trend": "Phone-gun transition edit trend — creators use the phone-turns-into-gun reveal format for Shorts hook style driven by transition and phonetrick hashtags in December 2026",
+      "evidence": "A YouTube Short titled 'Phone gun trend but make it transition ✨' appeared approximately 1 day ago (December 6, 2026), indicating an active transition-edit format where the phone itself becomes the visual prop that 'fires' into the next clip. The format is being actively posted this week.",
+      "source": "https://www.youtube.com/shorts/F9k_nqRzVy8",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_phone_gun_transition_hook",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "f09b8f51d77a",
+      "platform": "youtube",
+      "trend": "Airgun and pellet-gun hunting Shorts surge — #airgunhunting and #pelletguns clips driving engagement among pest-control and small-game hunting creators in December 2026",
+      "evidence": "Multiple YouTube Shorts appear in search results tagged #airgunhunting, #slingshot, and #viralvideo. One Short titled 'Air rifle hunting pet hen' and another titled 'Airgun Fish Hunting' both use #pelletguns and #hunting. The hashtag volume and recency indicate an active creator cluster around this format in late 2026.",
+      "source": "https://www.youtube.com/shorts/jCc2iId66F8",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "c994d4346758",
+      "platform": "youtube",
+      "trend": "Long-range hunting debate format — controversy Shorts posing viewer opinion on long-range hunting ethics generating high comment velocity in December 2026",
+      "evidence": "A YouTube Short titled 'What Are Your Thoughts on The Long Range Hunting Fad?' tagged #nolowballers #gunbroker #shorts #firearms directly invites viewer opinion. The question-and-controversy format targeting ethics/skill debates is an established driver of comment velocity on firearms Shorts and continues to surface in trend searches.",
+      "source": "https://www.youtube.com/shorts/GBttbGa9vHc",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "afe44840e9e0",
+      "platform": "youtube",
+      "trend": "Short-barrel rifle content — RWS Short Rifle cartridge Shorts explaining full performance from short barrels targeting technical deer season hunters",
+      "evidence": "Two YouTube videos appear for RWS Short Rifle cartridges: 'RWS Short Rifle' and 'RWS Short Rifle cartridges: Full performance from short barrels.' The format covers technical firearm topics (cartridge selection, barrel length tradeoffs) with educational hook framing, a format with proven shelf life among deer season hunters in December.",
+      "source": "https://www.youtube.com/watch?v=LLg0xaGZEUE",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "a069c94c3de9",
+      "platform": "youtube",
+      "trend": "Anti-drone shooting content surge — IBIS Arms posts Shorts on anti-drone and long-range PRS shooting formats gaining traction December 2026",
+      "evidence": "IBIS Hunting And Arms channel appears in results with recent Shorts uploads covering long-range shooting, PRS competition, shotguns, and anti-drone shooting. Anti-drone and tactical shooting Shorts represent a crossover niche between firearms and technology content that is gaining traction in late 2026.",
+      "source": "https://www.youtube.com/@IbisArms/shorts",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_tactical_category_intro_overlay",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}

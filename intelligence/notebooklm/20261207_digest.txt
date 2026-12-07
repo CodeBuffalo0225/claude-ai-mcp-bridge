@@ -1,0 +1,123 @@
+CutPilot Weekly Trend Digest — 2026-12-07
+Generated: 2026-12-07T13:03:40Z
+Niche: Hunting / Outdoors / Firearms / Outdoor Lifestyle
+
+================================================================================
+YOUTUBE
+================================================================================
+
+• Phone-gun transition edit trend — creators use the phone-turns-into-gun reveal format for Shorts hook style driven by transition and phonetrick hashtags in December 2026
+  Evidence: "A YouTube Short titled 'Phone gun trend but make it transition ✨' appeared approximately 1 day ago (December 6, 2026), indicating an active transition-edit format where the phone itself becomes the visual prop that 'fires' into the next clip."
+  Source: https://www.youtube.com/shorts/F9k_nqRzVy8
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: YES → edit_phone_gun_transition_hook
+
+• Airgun and pellet-gun hunting Shorts surge — #airgunhunting and #pelletguns clips driving engagement among pest-control and small-game hunting creators in December 2026
+  Evidence: "Multiple YouTube Shorts appear in search results tagged #airgunhunting, #slingshot, and #viralvideo. One Short titled 'Air rifle hunting pet hen' and another titled 'Airgun Fish Hunting' both use #pelletguns and #hunting."
+  Source: https://www.youtube.com/shorts/jCc2iId66F8
+  Confidence: HIGH | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Long-range hunting debate format — controversy Shorts posing viewer opinion on long-range hunting ethics generating high comment velocity in December 2026
+  Evidence: "A YouTube Short titled 'What Are Your Thoughts on The Long Range Hunting Fad?' tagged #nolowballers #gunbroker #shorts #firearms directly invites viewer opinion."
+  Source: https://www.youtube.com/shorts/GBttbGa9vHc
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Short-barrel rifle content — RWS Short Rifle cartridge Shorts explaining full performance from short barrels targeting technical deer season hunters
+  Evidence: "Two YouTube videos appear for RWS Short Rifle cartridges: 'RWS Short Rifle' and 'RWS Short Rifle cartridges: Full performance from short barrels.'"
+  Source: https://www.youtube.com/watch?v=LLg0xaGZEUE
+  Confidence: HIGH | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Anti-drone shooting content surge — IBIS Arms posts Shorts on anti-drone and long-range PRS shooting formats gaining traction December 2026
+  Evidence: "IBIS Hunting And Arms channel appears in results with recent Shorts uploads covering long-range shooting, PRS competition, shotguns, and anti-drone shooting."
+  Source: https://www.youtube.com/@IbisArms/shorts
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: YES → edit_tactical_category_intro_overlay
+
+================================================================================
+TIKTOK
+================================================================================
+
+• Deer hunting comedy fail skit — Skyler Bradley-style comedy moments from deer season getting 112K-plus likes on TikTok in fall-winter 2026
+  Evidence: "Creator @skylerbradley posted multiple deer-hunting comedy skit clips in fall 2026. One clip reached 112.9K likes and 552 comments, another ('Oh No! I Spined Him Again!') earned 31.3K likes."
+  Source: https://www.tiktok.com/@skylerbradley/video/7439563872970804522
+  Confidence: HIGH | cutpilotRelevant: YES | bridgeRelevant: YES → edit_comedy_fail_timing_cut
+
+• 6.5 PRC caliber debate TikTok — rifle caliber comparison content drawing viewer opinion and debate on best deer season cartridge
+  Evidence: "The #huntingrifle TikTok tag page surfaces a 6.5 PRC caliber debate video and mule deer hunt content. Caliber comparison and 'which round should I use?' opinion-bait formats are actively driving comments in late-season rifle hunting discussions."
+  Source: https://www.tiktok.com/tag/huntingrifle
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Hunting rifles are back discovery surge — late-season deer hunting rifle content trending on TikTok in December 2026 as rifle season closes
+  Evidence: "TikTok's Discover page for 'Hunting rifles are back' shows active creator volume around late-season rifle hunting topics. The timing aligns with December rifle season close in many US states."
+  Source: https://www.tiktok.com/discover/Huntiing-rifles-are-back
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Hunt spotlight fail comedy format — WHERES THE SPOTLIGHT style hunt failure comedy achieving 100K-plus likes a repeatable short comedy format for hunting creators
+  Evidence: "Creator @trentellis posted 'WHERES THE SPOTLIGHT??' tagged #fyp #foryou #viral #deer #huntingseason #funny #comedyvideo and achieved 104.6K likes and 329 comments."
+  Source: https://www.tiktok.com/@trentellis/video/7285177015609675050
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• British gunmaker field-sports crossover — custom English gunmaker channels posting British field-sports clips gaining traction in US hunting TikTok community
+  Evidence: "The #gunmakers TikTok tag page features an English gunmaker posting British field-sports content and a custom gunmaker's build videos. British-aesthetic gun-craft content (driven, grouse, bespoke shotgun builds) is finding a crossover US audience."
+  Source: https://www.tiktok.com/tag/gunmakers?lang=en
+  Confidence: LOW | cutpilotRelevant: NO | bridgeRelevant: NO
+
+================================================================================
+INSTAGRAM
+================================================================================
+
+• Tree-stand Reels with female hunting creator POV — Eva Shockey-style content drawing in new female hunters with emotional storytelling and family involvement in deer season 2026
+  Evidence: "Multiple influencer directories cite Eva Shockey's tree-stand reels, cooking segments, and pink-camo myth content as driving new female hunter audience growth. Family-involvement framing and emotional first-hunt storytelling are described as the leading Reels format."
+  Source: https://influencersworship.com/female_hunting_instagram_influencers/
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Venison meal-prep Reels — farm-to-table cooking content tied to the hunt driving family-friendly engagement at end of deer season in December 2026
+  Evidence: "Creator Melissa Bachman is cited in hunting influencer directories for sharing family-friendly venison meal prep Reels. The farm-to-table frame — from field to plate in one Reel — is a December format that extends hunting content's season after deer tags fill."
+  Source: https://influencersworship.com/hunting_instagram_influencers/
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: YES → edit_recipe_step_overlay
+
+• Pink-camo myth-busting Reels — female hunting creators debunking gear myths while showcasing authentic hunt footage reaching 50-percent-plus non-follower audiences
+  Evidence: "Eva Shockey's Instagram content is noted for 'discussions on pink camouflage myths' that challenge assumptions about female hunter gear preferences. This debunking-format Reel reaches non-follower audiences through the Instagram Reels algorithm's preference for original, opinion-driven content."
+  Source: https://www.modash.io/find-influencers/hunting/male
+  Confidence: LOW | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Derek Wolfe Wolfe Untamed Season 3 hype Reels — NFL-to-hunter crossover creator generating buzz Reels for Season 3 blending sport identity with outdoor lifestyle
+  Evidence: "Modash's September 2026 male hunting influencer ranking on Instagram includes Derek Wolfe, whose 'Season 3 of Wolfe Untamed is on the way.' NFL-to-outdoorsman crossover creator content blends athletic identity with hunting lifestyle."
+  Source: https://www.modash.io/find-influencers/hunting/male
+  Confidence: MEDIUM | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Hiking-to-hunting outdoor brand pivot Reels — outdoor brands traditionally in hiking and camping publishing hunting-niche Reels to expand revenue reach in winter 2026
+  Evidence: "garrisoneverest.com notes: 'outdoor brands that have traditionally focused on hiking and camping are expanding into hunting to balance revenue streams.' This signals a wave of non-endemic outdoor brands entering the hunting Reels space."
+  Source: https://www.garrisoneverest.com/category/outdoor-industry-marketing/
+  Confidence: MEDIUM | cutpilotRelevant: NO | bridgeRelevant: NO
+
+================================================================================
+LINKEDIN
+================================================================================
+
+• Founder-led short-form video outperforming company page posts — personal LinkedIn profiles drive 8x more engagement than company pages for outdoor and firearms brands in 2026
+  Evidence: "kometmedia.com reports 'personal profiles generate 8x more engagement than company pages,' and lescommunicateurs.ca highlights micro-influence and authentic personal voice as the leading organic reach driver on LinkedIn."
+  Source: https://www.kometmedia.com/blogs/linkedin-video-trends-for-b2b-in-2026
+  Confidence: HIGH | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• LinkedIn video hits 5.90 percent engagement rate in Q2 2026 — outdoor brands posting 30 to 90 second native video seeing above-average engagement benchmarks versus static posts
+  Evidence: "blog.mean.ceo's 'Short-Form Video Marketing Trends December 2026' and kometmedia.com both cite a 5.90% video engagement rate on LinkedIn in Q2 2026. The 30–90 second format is cited as the sweet spot for small-business accounts."
+  Source: https://blog.mean.ceo/short-form-video-marketing-trends-december-2026/
+  Confidence: HIGH | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Outdoor brands pivoting from hiking and camping to hunting content on LinkedIn — manufacturers and outfitters expanding B2B presence through short-form hunting clips to target dealers and distributors
+  Evidence: "garrisoneverest.com notes outdoor brands expanding into hunting to balance revenue streams. Walker Media and Garrison Everest describe LinkedIn as 'a goldmine for B2B marketing, partnership development, and brand authority' in the outdoor and firearms space."
+  Source: https://www.garrisoneverest.com/category/outdoor-industry-marketing/
+  Confidence: MEDIUM | cutpilotRelevant: NO | bridgeRelevant: NO
+
+• Phone-only authentic LinkedIn video format — outdoor small businesses posting phone-shot unpolished clips of products in the field outperforming studio production in B2B feed
+  Evidence: "primediamarketing.com and smallbusinessvault.com both state 'a phone with decent light and audio is enough' and that over-produced content underperforms authentic, in-field phone footage on LinkedIn."
+  Source: https://primediamarketing.com/short-form-video-small-businesses/
+  Confidence: HIGH | cutpilotRelevant: YES | bridgeRelevant: NO
+
+• Cross-platform repurposing from TikTok and Reels to LinkedIn native upload — removing watermarks and reformatting 9:16 field footage for LinkedIn native upload to maximize organic reach
+  Evidence: "taja.ai and primediamarketing.com recommend posting the same video natively on TikTok, Instagram Reels, YouTube Shorts, LinkedIn, and Facebook Reels — but emphasize that LinkedIn native upload (not linked video) is required for feed engagement. Removing TikTok/Instagram watermarks before LinkedIn upload is explicitly highlighted."
+  Source: https://www.taja.ai/blog/short-form-video-trends
+  Confidence: HIGH | cutpilotRelevant: YES | bridgeRelevant: YES → edit_linkedin_watermark_strip_reformat
+
+================================================================================
+END OF DIGEST
+================================================================================

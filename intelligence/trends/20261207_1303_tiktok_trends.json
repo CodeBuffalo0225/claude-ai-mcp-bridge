@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "tiktok",
+  "generatedAt": "2026-12-07T13:03:40Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "fd4cd17f7aa0",
+      "platform": "tiktok",
+      "trend": "Deer hunting comedy fail skit — Skyler Bradley-style comedy moments from deer season getting 112K-plus likes on TikTok in fall-winter 2026",
+      "evidence": "Creator @skylerbradley posted multiple deer-hunting comedy skit clips in fall 2026. One clip reached 112.9K likes and 552 comments, another ('Oh No! I Spined Him Again!') earned 31.3K likes. The comedy-fail format — staged or real hunting mishaps delivered with comedic timing — is a repeatable, highly shareable format for the December late-season audience.",
+      "source": "https://www.tiktok.com/@skylerbradley/video/7439563872970804522",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_comedy_fail_timing_cut",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "157d26352f83",
+      "platform": "tiktok",
+      "trend": "6.5 PRC caliber debate TikTok — rifle caliber comparison content drawing viewer opinion and debate on best deer season cartridge",
+      "evidence": "The #huntingrifle TikTok tag page surfaces a 6.5 PRC caliber debate video and mule deer hunt content. Caliber comparison and 'which round should I use?' opinion-bait formats are actively driving comments in late-season rifle hunting discussions on TikTok in December 2026.",
+      "source": "https://www.tiktok.com/tag/huntingrifle",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "d31ffdfe8632",
+      "platform": "tiktok",
+      "trend": "Hunting rifles are back discovery surge — late-season deer hunting rifle content trending on TikTok in December 2026 as rifle season closes",
+      "evidence": "TikTok's Discover page for 'Hunting rifles are back' (tiktok.com/discover/Huntiing-rifles-are-back) shows active creator volume around late-season rifle hunting topics. The timing aligns with December rifle season close in many US states, driving nostalgia and 'this season wrap-up' clip formats.",
+      "source": "https://www.tiktok.com/discover/Huntiing-rifles-are-back",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "0f20ef58797a",
+      "platform": "tiktok",
+      "trend": "Hunt spotlight fail comedy format — WHERES THE SPOTLIGHT style hunt failure comedy achieving 100K-plus likes a repeatable short comedy format for hunting creators",
+      "evidence": "Creator @trentellis posted 'WHERES THE SPOTLIGHT??' tagged #fyp #foryou #viral #deer #huntingseason #funny #comedyvideo and achieved 104.6K likes and 329 comments. The hunt-failure-at-critical-moment format (spotlight fails, spooking game, equipment malfunction) is a reliably viral comedy formula for hunting TikTok.",
+      "source": "https://www.tiktok.com/@trentellis/video/7285177015609675050",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "587409102473",
+      "platform": "tiktok",
+      "trend": "British gunmaker field-sports crossover — custom English gunmaker channels posting British field-sports clips gaining traction in US hunting TikTok community",
+      "evidence": "The #gunmakers TikTok tag page features an English gunmaker posting British field-sports content and a custom gunmaker's build videos. British-aesthetic gun-craft content (driven, grouse, bespoke shotgun builds) is finding a crossover US audience on TikTok hunting feeds in December 2026, suggesting an aspirational lifestyle crossover trend.",
+      "source": "https://www.tiktok.com/tag/gunmakers?lang=en",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    }
+  ]
+}

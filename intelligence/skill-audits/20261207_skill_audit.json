@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-07T13:03:40Z",
+  "weekOf": "2026-12-07",
+  "auditSource": "weekly-trend-refresh",
+  "existingBridgeTools": [
+    "edit_visual_velocity_pacing",
+    "edit_pas_hook_structure",
+    "edit_pattern_break_insert",
+    "edit_pov_transformation_cut",
+    "edit_split_screen_comparison",
+    "edit_text_overlay_hook",
+    "edit_split_screen_reaction",
+    "edit_reels_two_second_hook",
+    "edit_overhead_reveal_angle",
+    "edit_pov_text_exaggeration",
+    "edit_reformat_for_linkedin",
+    "edit_three_signal_hook",
+    "edit_bold_text_motion_hook",
+    "edit_reaction_reveal_cut",
+    "edit_three_panel_what_i_did",
+    "edit_rapid_cut_pacing",
+    "edit_first_frame_text_hook",
+    "edit_text_situation_setup",
+    "edit_three_panel_horizontal_split",
+    "edit_movement_text_compound_hook",
+    "edit_gear_reveal_transformation",
+    "edit_tiktok_longform_sequence",
+    "edit_authentic_raw_cut",
+    "edit_two_second_instagram_hook",
+    "edit_linkedin_raw_founder_cut",
+    "edit_shorts_to_longform_clip",
+    "edit_hook_first_pacing",
+    "edit_pattern_interrupt_cuts",
+    "edit_loop_ending_stitch",
+    "edit_reveal_moment_cut",
+    "edit_product_demo_overlay",
+    "edit_caption_hook_overlay",
+    "edit_before_after_split",
+    "edit_product_tag_cta_insert",
+    "edit_silent_view_caption_burn",
+    "edit_retention_pacing_audit",
+    "edit_hook_timing_enforcer",
+    "edit_hunt_comedy_reveal",
+    "edit_tension_first_hook",
+    "edit_how_to_step_overlay",
+    "edit_field_authenticity_preset",
+    "edit_linkedin_short_clip_formatter",
+    "edit_longform_to_linkedin_cut",
+    "edit_linkedin_cta_endcard",
+    "edit_legal_explainer_text_overlay",
+    "edit_visual_first_hook_cut",
+    "edit_action_speed_ramp",
+    "edit_loop_hook_callback_insert",
+    "edit_wildlife_drama_tension_cut",
+    "edit_blooper_comedy_timing_cut",
+    "edit_cross_platform_export_batch",
+    "edit_product_tag_cta_reels_insert",
+    "edit_linkedin_90s_dual_feed_formatter"
+  ],
+  "newCandidatesThisWeek": [
+    {
+      "tool": "edit_phone_gun_transition_hook",
+      "platform": "youtube",
+      "rationale": "Renders a phone-to-gun reveal transition at the opening 1.5 seconds of a Short — the phone prop in the creator's hand transforms via a cut or wipe into a firearm, used as a cold-hook technique before cutting to the actual hunting or firearms content. Covers the 'Phone gun trend but make it transition' format surfacing on YouTube Shorts in December 2026. Distinct from edit_pov_transformation_cut (perspective/environment transformation) and edit_text_overlay_hook (text-only hook) in being a physical-prop reveal transition specifically formatted for the phone-becomes-weapon viral hook structure.",
+      "trendId": "7107236c29ff",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_tactical_category_intro_overlay",
+      "platform": "youtube",
+      "rationale": "Inserts a category-label intro card in the first 2 seconds of a tactical or specialty shooting Short — e.g., 'ANTI-DRONE' or 'PRS COMPETITION' — using bold contrast text on a dark overlay, then cuts to footage. Covers IBIS Arms-style tactical/specialty shooting Shorts that require instant audience orientation before demonstrating niche content (anti-drone, long-range PRS, shotgun). Distinct from edit_text_overlay_hook (hook statement) and edit_legal_explainer_text_overlay (legal context overlay) in being a category-identifier card for specialty shooting disciplines.",
+      "trendId": "a069c94c3de9",
+      "priority": "LOW"
+    },
+    {
+      "tool": "edit_comedy_fail_timing_cut",
+      "platform": "tiktok",
+      "rationale": "Identifies the peak comedy-failure moment in a hunting clip (the shot that misses, the spooked animal, the equipment malfunction) and applies a beat-hold pause of 0.3–0.5s before the punchline cut, then accelerates to the reaction shot. Directly covers the Skyler Bradley deer-hunting comedy fail format achieving 112.9K likes in fall 2026. Distinct from edit_blooper_comedy_timing_cut (generic blooper timing) in being specifically tuned to the hunting-failure arc: build-up, hold, punchline reveal, creator reaction, with optional caption overlay at the hold frame.",
+      "trendId": "fd4cd17f7aa0",
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_recipe_step_overlay",
+      "platform": "instagram",
+      "rationale": "Inserts numbered step cards (Step 1 / Step 2 / Step 3) with ingredient or action labels over a venison cooking Reel, timed to match footage transitions between prep stages. Covers the farm-to-table venison meal prep Reel format (Melissa Bachman style) driving family-friendly engagement in December 2026 as deer season closes. Distinct from edit_how_to_step_overlay (instructional how-to steps for gear or technique) in being specifically formatted for cooking/recipe content with ingredient-quantity labels and a visual recipe-card aesthetic.",
+      "trendId": "f7beaa465fe0",
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_linkedin_watermark_strip_reformat",
+      "platform": "linkedin",
+      "rationale": "Detects and masks TikTok and Instagram watermark regions on a repurposed 9:16 clip, then re-encodes to LinkedIn native upload specs (H.264, ≤200MB, metadata stripped of origin tags) with optional burnt-in captions. Covers the cross-platform repurposing workflow explicitly highlighted in multiple 2026 sources as the most important step for LinkedIn organic reach — removing platform watermarks before native upload. Distinct from edit_linkedin_native_export_format (encoding/metadata export pass without watermark detection) in adding watermark-region masking as the primary operation.",
+      "trendId": "4a7084849d72",
+      "priority": "HIGH"
+    }
+  ],
+  "deprecationCandidates": [],
+  "persistingCandidatesFromPriorWeek": [
+    {
+      "tool": "edit_action_highlight_cut",
+      "platform": "youtube",
+      "weeksSignaled": 2,
+      "note": "New candidate last week (20261130, trendId a1288a3669e9) for air-rifle hunting Shorts. Airgun/pellet-gun hunting surge returned this week (trendId f09b8f51d77a) but marked bridgeRelevant=false as edit_action_highlight_cut already covers it. Signal persists — promote to scaffolding priority."
+    },
+    {
+      "tool": "edit_highlight_reel_fast_cut",
+      "platform": "tiktok",
+      "weeksSignaled": 2,
+      "note": "New candidate last week (20261130, trendId fe0288104dfd) for bowhunting reel compilation. The hunting comedy fail and spotlight fail formats this week (trendIds fd4cd17f7aa0, 0f20ef58797a) drive different cut logic (comedy timing vs. fast-cut compilation), but late-season TikTok hunting remains highly active. Comedy fail timing is distinct enough to warrant edit_comedy_fail_timing_cut as a separate tool — these two are pipeline-adjacent, not duplicates."
+    }
+  ],
+  "orchestratorNote": "orchestrator.ts not present in this repository — skill audit generated directly from bridgeRelevant signals in the 4 platform TrendReports by the weekly refresh job. Agent 2 (platform strategist) could not be invoked. Platform rules regeneration step skipped.",
+  "summary": "5 new bridge tool candidates identified this week. High priority: edit_comedy_fail_timing_cut (TikTok — comedy-failure beat-hold cut for 100K+ like hunting skit format), edit_linkedin_watermark_strip_reformat (LinkedIn — watermark masking + native reformat for cross-platform repurpose workflow cited by 4+ 2026 sources). Medium priority: edit_phone_gun_transition_hook (YouTube — phone-to-gun reveal transition hook trending December 2026), edit_recipe_step_overlay (Instagram — numbered step cards for venison meal-prep Reels at deer-season close). Low priority: edit_tactical_category_intro_overlay (YouTube — category-label intro for anti-drone/PRS specialty shooting Shorts). Two tools persisting from last week: edit_action_highlight_cut (airgun hunting Shorts signal returned), edit_highlight_reel_fast_cut (late-season TikTok hunting remains active). Week of December 7 is late-season close for many US deer states — content is shifting toward season-wrap recaps, venison cooking, gear reviews, and comedy retrospectives. LinkedIn 5.90% video engagement and 8x personal-profile reach advantage represent the week's strongest first-mover signal for outdoor small businesses without an established LinkedIn presence."
+}

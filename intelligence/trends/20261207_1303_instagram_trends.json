@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "instagram",
+  "generatedAt": "2026-12-07T13:03:40Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "04d857c3cb3c",
+      "platform": "instagram",
+      "trend": "Tree-stand Reels with female hunting creator POV — Eva Shockey-style content drawing in new female hunters with emotional storytelling and family involvement in deer season 2026",
+      "evidence": "Multiple influencer directories (influencersworship.com Top 80 Female Hunting Influencers 2026, ainfluencer.com Top 20 American Hunting Influencers) cite Eva Shockey's tree-stand reels, cooking segments, and pink-camo myth content as driving new female hunter audience growth. Family-involvement framing and emotional first-hunt storytelling are described as the leading Reels format for female hunting creators in the December close-of-season window.",
+      "source": "https://influencersworship.com/female_hunting_instagram_influencers/",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "f7beaa465fe0",
+      "platform": "instagram",
+      "trend": "Venison meal-prep Reels — farm-to-table cooking content tied to the hunt driving family-friendly engagement at end of deer season in December 2026",
+      "evidence": "Creator Melissa Bachman is cited in hunting influencer directories for sharing family-friendly venison meal prep Reels. The farm-to-table frame — from field to plate in one Reel — is a December format that extends hunting content's season after deer tags fill, reaching food audiences beyond core hunting followers.",
+      "source": "https://influencersworship.com/hunting_instagram_influencers/",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_recipe_step_overlay",
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "7c04f4e76cb3",
+      "platform": "instagram",
+      "trend": "Pink-camo myth-busting Reels — female hunting creators debunking gear myths while showcasing authentic hunt footage reaching 50-percent-plus non-follower audiences",
+      "evidence": "Eva Shockey's Instagram content is noted across multiple 2026 influencer rankings for 'discussions on pink camouflage myths' that challenge assumptions about female hunter gear preferences. This debunking-format Reel reaches non-follower audiences through the Instagram Reels algorithm's preference for original, opinion-driven content that generates saves and shares.",
+      "source": "https://www.modash.io/find-influencers/hunting/male",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "d3f5975afb7e",
+      "platform": "instagram",
+      "trend": "Derek Wolfe Wolfe Untamed Season 3 hype Reels — NFL-to-hunter crossover creator generating buzz Reels for Season 3 blending sport identity with outdoor lifestyle",
+      "evidence": "Modash's September 2026 male hunting influencer ranking on Instagram includes Derek Wolfe, whose 'Season 3 of Wolfe Untamed is on the way.' NFL-to-outdoorsman crossover creator content blends athletic identity with hunting lifestyle — a proven format for reaching sports audiences with outdoor content in December 2026.",
+      "source": "https://www.modash.io/find-influencers/hunting/male",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "hunting Instagram Reels December 2026 deer season viral content creators"
+    },
+    {
+      "id": "a81d02ea44fa",
+      "platform": "instagram",
+      "trend": "Hiking-to-hunting outdoor brand pivot Reels — outdoor brands traditionally in hiking and camping publishing hunting-niche Reels to expand revenue reach in winter 2026",
+      "evidence": "A 2026 agency blog post from garrisoneverest.com notes: 'outdoor brands that have traditionally focused on hiking and camping are expanding into hunting to balance revenue streams.' This signals a wave of non-endemic outdoor brands entering the hunting Reels space, increasing competition but also expanding the content ecosystem for hunting-adjacent audiences in December 2026.",
+      "source": "https://www.garrisoneverest.com/category/outdoor-industry-marketing/",
+      "firstSeen": "2026-12-07T13:03:40Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}
