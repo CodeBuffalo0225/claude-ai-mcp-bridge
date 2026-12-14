@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "instagram",
+  "generatedAt": "2026-12-14T13:02:00Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "8fb4772eeafb",
+      "platform": "instagram",
+      "trend": "SHOT Show 2026 follow-on compensator and 2011 pistol product demo Reels — continuing social traction from show for double-stack 1911 and compensator accessories among IG firearms creators",
+      "evidence": "A Ronin's Grips blog post analyzing SHOT Show 2026 social media engagement identifies three meta-trends dominating the show: compensators, 2011 pistols, and vendors showcasing preproduction models. The post notes these categories are driving Instagram engagement among firearms creators. 'Understanding Three Meta Trends That Dominated SHOT Show 2026 — Compensators, 2011s and Vendors Showing Preproduction Models.'",
+      "source": "https://blog.roninsgrips.com/understanding-three-meta-trends-that-dominated-shot-show-2026/",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "d0f0dd8039d8",
+      "platform": "instagram",
+      "trend": "Deer season wrap venison recipe Reels — family-friendly farm-to-table venison cooking content as deer seasons close mid-December 2026 driving saves and shares from hunting community",
+      "evidence": "December 14, 2026 marks the close of peak whitetail deer season across most US states. The prior weekly digest (20261207) documented this trend building; the 20261207 skill audit lists edit_recipe_step_overlay as a HIGH-priority new bridge tool candidate specifically for venison cooking Reel step overlays (Melissa Bachman style). The format is now at peak seasonal expression.",
+      "source": "https://intelligence/trends/20261207_1303_instagram_trends.json",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "e96a24134b5c",
+      "platform": "instagram",
+      "trend": "Cross-platform watermark-free repurpose workflow Reels — hunting creators removing TikTok watermarks and reuploading natively to Instagram for organic reach boost in December 2026",
+      "evidence": "The 20261207 LinkedIn TrendReport (trendId 4a7084849d72) flagged the LinkedIn watermark-stripping workflow as a HIGH-priority bridge tool candidate. The same logic applies on Instagram: multiple 2026 marketing sources explicitly warn that watermarked TikTok reposts are suppressed by Instagram's algorithm. Hunting creators who strip watermarks before native IG upload report significantly higher reach.",
+      "source": "https://intelligence/trends/20261207_1303_linkedin_trends.json",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_watermark_strip_native_reformat",
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "c9150a929f5a",
+      "platform": "instagram",
+      "trend": "Best of 2026 hunting and firearms gear countdown Reels — end-of-year top-picks slideshow or Reel format for annual gear reviews gaining saves among hunting enthusiasts",
+      "evidence": "December 2026 marks peak publishing for annual gear review and 'best of year' content. Instagram's save mechanic rewards useful listicle Reels — gear-review countdowns ('My top 5 hunting purchases of 2026') generate high save rates as followers bookmark for shopping. This format appears consistently in prior December trend cycles captured in this dataset (20261207, 20261130, 20261123).",
+      "source": "https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_best_of_year_countdown_overlay",
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "de72e24c8fb5",
+      "platform": "instagram",
+      "trend": "Outdoor brand authenticity behind-the-scenes Reel — small hunting and firearms brand founder-on-camera factory floor or field content outperforming polished ads on Instagram in December 2026",
+      "evidence": "A Garrison Everest 2026 outdoor brand marketing analysis states: 'short-form video [is] the cornerstone of outdoor brand marketing in 2026.' The Ronin's Grips SHOT Show 2026 post also notes the trend skews toward raw/authentic production over polished studio content among smaller firearms accessory brands. Multiple 2026 small-business social media guides reinforce 'authenticity beats polish' as the dominant Instagram Reel theme.",
+      "source": "https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}

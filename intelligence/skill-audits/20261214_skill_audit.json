@@ -1,0 +1,134 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-14T13:02:00Z",
+  "weekOf": "2026-12-14",
+  "auditSource": "weekly-trend-refresh",
+  "existingBridgeTools": [
+    "edit_visual_velocity_pacing",
+    "edit_pas_hook_structure",
+    "edit_pattern_break_insert",
+    "edit_pov_transformation_cut",
+    "edit_split_screen_comparison",
+    "edit_text_overlay_hook",
+    "edit_split_screen_reaction",
+    "edit_reels_two_second_hook",
+    "edit_overhead_reveal_angle",
+    "edit_pov_text_exaggeration",
+    "edit_reformat_for_linkedin",
+    "edit_three_signal_hook",
+    "edit_bold_text_motion_hook",
+    "edit_reaction_reveal_cut",
+    "edit_three_panel_what_i_did",
+    "edit_rapid_cut_pacing",
+    "edit_first_frame_text_hook",
+    "edit_text_situation_setup",
+    "edit_three_panel_horizontal_split",
+    "edit_movement_text_compound_hook",
+    "edit_gear_reveal_transformation",
+    "edit_tiktok_longform_sequence",
+    "edit_authentic_raw_cut",
+    "edit_two_second_instagram_hook",
+    "edit_linkedin_raw_founder_cut",
+    "edit_shorts_to_longform_clip",
+    "edit_hook_first_pacing",
+    "edit_pattern_interrupt_cuts",
+    "edit_loop_ending_stitch",
+    "edit_reveal_moment_cut",
+    "edit_product_demo_overlay",
+    "edit_caption_hook_overlay",
+    "edit_before_after_split",
+    "edit_product_tag_cta_insert",
+    "edit_silent_view_caption_burn",
+    "edit_retention_pacing_audit",
+    "edit_hook_timing_enforcer",
+    "edit_hunt_comedy_reveal",
+    "edit_tension_first_hook",
+    "edit_how_to_step_overlay",
+    "edit_field_authenticity_preset",
+    "edit_linkedin_short_clip_formatter",
+    "edit_longform_to_linkedin_cut",
+    "edit_linkedin_cta_endcard",
+    "edit_legal_explainer_text_overlay",
+    "edit_visual_first_hook_cut",
+    "edit_action_speed_ramp",
+    "edit_loop_hook_callback_insert",
+    "edit_wildlife_drama_tension_cut",
+    "edit_blooper_comedy_timing_cut",
+    "edit_cross_platform_export_batch",
+    "edit_product_tag_cta_reels_insert",
+    "edit_linkedin_90s_dual_feed_formatter",
+    "edit_phone_gun_transition_hook",
+    "edit_tactical_category_intro_overlay",
+    "edit_comedy_fail_timing_cut",
+    "edit_recipe_step_overlay",
+    "edit_linkedin_watermark_strip_reformat"
+  ],
+  "newCandidatesThisWeek": [
+    {
+      "tool": "edit_gunshot_sound_transition_cut",
+      "platform": "youtube+tiktok",
+      "rationale": "Inserts a fake gunshot audio cue at a beat-cut point between two clips, synchronized to the CapCut 'Shoot Noise Trend' audio template. The gunshot fires at frame N, the cut lands at frame N+2, and the next clip opens with a brief visual flash (white or black) at the cut point. Covers the cross-platform CapCut gunshot transition trend active on TikTok since ~December 7, 2026 and crossing into YouTube Shorts as of this week. Highest-priority new candidate: confirmed HIGH confidence on TikTok (trendId 47ec66da3dc1) and MEDIUM on YouTube (trendId e690ff0eff56). Distinct from edit_pattern_interrupt_cuts (generic mid-video cut interrupts) and edit_rapid_cut_pacing (overall pacing pass) in being a specific audio-synchronized single-beat gunshot transition operation at a user-specified in-point.",
+      "trendIds": ["47ec66da3dc1", "e690ff0eff56"],
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_watermark_strip_native_reformat",
+      "platform": "instagram+linkedin",
+      "rationale": "Detects TikTok and Instagram watermark regions in a repurposed 9:16 clip, masks them with a matched background fill or blur, then re-encodes to the target platform's native upload spec (Instagram: H.264/HEVC ≤4GB, 30fps; LinkedIn: H.264 ≤200MB, metadata stripped of origin tags) with optional burnt-in captions. Covers the cross-platform watermark-stripping workflow cited across Instagram (trendId e96a24134b5c, HIGH) and carried forward from the 20261207 LinkedIn HIGH-priority candidate (edit_linkedin_watermark_strip_reformat). This week's Instagram signal confirms the same requirement exists on Instagram, warranting a unified cross-platform tool rather than two separate ones. Extends edit_linkedin_watermark_strip_reformat (last week, trendId 4a7084849d72) by adding Instagram output profile.",
+      "trendIds": ["e96a24134b5c"],
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_linkedin_native_export_format",
+      "platform": "linkedin",
+      "rationale": "Re-encodes a finished clip to LinkedIn native upload specifications: H.264 baseline/main profile, ≤200MB, aspect ratio 1:1 or 16:9 or 9:16, strips YouTube/TikTok origin metadata, ensures audio at -14 LUFS for LinkedIn auto-play. Covers the 36% YoY LinkedIn video growth signal (trendId 5f696031a3fc, HIGH) and the explicit 'native upload outperforms linked video' finding from 99dollarsocial.com 2026. Distinct from edit_reformat_for_linkedin (which adjusts framing and caption burn-in) in being purely an encoding/metadata export pass with no visual changes — the final step before LinkedIn upload in a CutPilot export pipeline.",
+      "trendIds": ["5f696031a3fc"],
+      "priority": "HIGH"
+    },
+    {
+      "tool": "edit_price_comparison_text_overlay",
+      "platform": "youtube",
+      "rationale": "Burns a confrontational price-comparison text overlay onto the hook frame of a firearms or gear review Short: dollar-price anchor on the left ('$1,000 Glock'), vs. challenger price on the right ('$349 [brand]'), with a bold 'vs.' separator. The overlay appears in the first 1.5 seconds and stays through the hook statement. Covers the 'Nobody's Buying (But Outshoot $1,000 Glocks)' handgun value-comparison Shorts format (trendId ad93ed739695, MEDIUM) surfacing this week. Distinct from edit_text_overlay_hook (generic text hook) and edit_product_demo_overlay (product feature callouts) in being specifically a price-anchor comparison overlay designed to trigger the underdog-vs-expensive-brand debate response in comments.",
+      "trendIds": ["ad93ed739695"],
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_before_after_linkedin_cut",
+      "platform": "linkedin",
+      "rationale": "Structures a clip into a strict Before/After/What-caused-it arc: (1) first 5s — 'Before' label card + footage, (2) middle cut — 'After' label card + footage, (3) final 5s — text card explaining the cause or decision. Total runtime 15–25 seconds. Covers the November 2026 mean.ceo 'Before/After + What caused it (15–25 seconds)' LinkedIn format (trendId 6b3eaf469f82, HIGH). Directly applicable to outdoor brand storytelling: product iteration, field-test before/after, habitat improvement, range makeover. Distinct from edit_before_after_split (side-by-side simultaneous comparison) in being a sequential narrative arc with an explanatory cause card at the end, optimized for LinkedIn's professional audience expectation of outcome-focused content.",
+      "trendIds": ["6b3eaf469f82"],
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_product_wishlist_countdown_overlay",
+      "platform": "tiktok",
+      "rationale": "Inserts numbered countdown cards (5 → 1) overlaid on rapid product cuts in a gift-guide TikTok — each card shows rank number, product name, and optional price, timed to a 1–2 second cut per product. Final frame holds on a CTA card ('Link in bio for all 5'). Covers the December peak hunting-gear gift-guide format on TikTok (trendId 592739c1530c, MEDIUM). Distinct from edit_product_demo_overlay (single product feature callouts) and edit_product_tag_cta_insert (shoppable tag insert) in being a multi-item sequential countdown structure designed specifically for the '5 picks' gift-list format that peaks in mid-December.",
+      "trendIds": ["592739c1530c"],
+      "priority": "MEDIUM"
+    },
+    {
+      "tool": "edit_best_of_year_countdown_overlay",
+      "platform": "instagram",
+      "rationale": "Renders an end-of-year top-picks countdown overlay on a gear review Reel: numbered rank cards (e.g., '#5 of 2026', '#4 of 2026') timed to footage transitions, with product name and brief descriptor burned in. Final card shows '#1 pick' with a save-prompt CTA. Covers the December peak 'Best of 2026' hunting and firearms gear countdown Reel format (trendId c9150a929f5a, MEDIUM). Distinct from edit_product_wishlist_countdown_overlay (TikTok gift-guide countdown with price focus) in being an annual retrospective format with year-branded rank cards, optimized for Instagram's save mechanic on gear content.",
+      "trendIds": ["c9150a929f5a"],
+      "priority": "MEDIUM"
+    }
+  ],
+  "deprecationCandidates": [],
+  "persistingCandidatesFromPriorWeek": [
+    {
+      "tool": "edit_recipe_step_overlay",
+      "platform": "instagram",
+      "weeksSignaled": 2,
+      "note": "New candidate last week (20261207, trendId f7beaa465fe0) for venison cooking Reel step overlays. This week's Instagram signal (trendId d0f0dd8039d8) confirms the trend is now at peak seasonal expression as deer seasons close mid-December. Promote to scaffolding priority — peak window is this week through December 21."
+    },
+    {
+      "tool": "edit_linkedin_watermark_strip_reformat",
+      "platform": "linkedin+instagram",
+      "weeksSignaled": 2,
+      "note": "HIGH-priority candidate from 20261207 (trendId 4a7084849d72) for LinkedIn watermark stripping. This week an Instagram signal (trendId e96a24134b5c) confirms the same requirement on Instagram. Superseded by the new edit_watermark_strip_native_reformat candidate above, which covers both platforms in one tool. Recommend merging the two into edit_watermark_strip_native_reformat rather than scaffolding two separate tools."
+    }
+  ],
+  "orchestratorNote": "orchestrator.ts not present in this repository — skill audit generated directly from bridgeRelevant signals in the 4 platform TrendReports by the weekly refresh job. Agent 2 (platform strategist) could not be invoked. Platform rules regeneration step skipped. ts-node not available in package.json devDependencies.",
+  "summary": "7 new bridge tool candidates identified this week. HIGH priority (3): edit_gunshot_sound_transition_cut (YouTube+TikTok — dual-platform CapCut gunshot audio-beat transition confirmed on both platforms; most actionable new tool this week), edit_watermark_strip_native_reformat (Instagram+LinkedIn — cross-platform watermark-masking + native reformat; supersedes last week's edit_linkedin_watermark_strip_reformat), edit_linkedin_native_export_format (LinkedIn — encoding/metadata-only export pass for LinkedIn native upload advantage). MEDIUM priority (4): edit_price_comparison_text_overlay (YouTube — price-anchor underdog-vs-brand comparison hook), edit_before_after_linkedin_cut (LinkedIn — 15–25s Before/After/Why arc for outdoor brand storytelling), edit_product_wishlist_countdown_overlay (TikTok — Dec peak gift-guide countdown overlay), edit_best_of_year_countdown_overlay (Instagram — end-of-year top-picks Reel with save-prompt CTA). Two tools persisting from last week: edit_recipe_step_overlay (venison cooking Reels now at December peak — prioritize scaffolding this week), edit_linkedin_watermark_strip_reformat (superseded by edit_watermark_strip_native_reformat). Week of December 14 is the peak of three simultaneous seasonal cycles: deer season close (US whitetail), holiday gift-guide publishing, and end-of-year gear retrospectives — the highest-intensity content week of the year for the hunting/outdoors/firearms niche."
+}

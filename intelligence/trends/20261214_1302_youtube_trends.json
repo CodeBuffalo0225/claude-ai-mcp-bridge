@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "youtube",
+  "generatedAt": "2026-12-14T13:02:00Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "6d8dd2e5fc01",
+      "platform": "youtube",
+      "trend": "Airgun and pellet-gun small-game hunting Shorts continuing surge — turtle and fish hunting clips with #pelletguns #hunting tags active on YouTube Shorts December 2026",
+      "evidence": "Two YouTube Shorts appear in search results for airgun hunting: 'Airgun Fish 🐠🐟 Hunting / Airgun Hunting' (posted ~10 days ago) and 'Turtle 🐢 Hunting with Airgun 💥🕷️' (posted ~2 days ago), both tagged #hunting #slingshot #pelletguns #shorts #viral. The turtle hunting Short was posted approximately December 12, 2026 — confirming active creator output this week.",
+      "source": "https://www.youtube.com/shorts/UtqA_JVcCdk",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "15153941d4e4",
+      "platform": "youtube",
+      "trend": "Biggest Trend in the Hunting Rifle Industry explainer Shorts format — industry-insight hook with clickbait headline driving engagement among rifle hunters December 2026",
+      "evidence": "A YouTube Short titled 'Biggest Trend in the Hunting Rifle Industry' (shorts/NjjNwI2xbXI) surfaces prominently in trend-search results. The format uses a declarative clickbait headline as the entire hook, then delivers an industry POV in under 60 seconds — a proven architecture for firearm and hunting Shorts that generates comment debate.",
+      "source": "https://www.youtube.com/shorts/NjjNwI2xbXI",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "ad93ed739695",
+      "platform": "youtube",
+      "trend": "Handgun value-comparison Shorts — confrontational '5 Handguns Nobody's Buying (But Outshoot $1,000 Glocks)' style comparison driving high watch time among pistol-carry creators",
+      "evidence": "A YouTube video titled '5 Handguns Nobody's Buying (But Outshoot $1,000 Glocks)' (youtube.com/watch?v=QBAGN4bikyM) surfaces at the top of this week's hunt/firearms Shorts trend search. The 'underdog vs. expensive brand' confrontational framing and the specific dollar-price anchor are driving high comment velocity and watch time, as the format triggers opinion splits in the comments.",
+      "source": "https://www.youtube.com/watch?v=QBAGN4bikyM",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_price_comparison_text_overlay",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "e690ff0eff56",
+      "platform": "youtube",
+      "trend": "CapCut gunshot transition sound edit crossing from TikTok to YouTube Shorts — hashtag #gunshot #transition #fyp #capcut driving transition-edit hook style among firearms and outdoor creators December 2026",
+      "evidence": "A TikTok discover page last updated December 7, 2026 for 'Shoot Noise Trend' shows CapCut-driven gunshot-sound transition edits tagged #trending #fyp #viral #gunshot #capcut actively crossing into YouTube Shorts format. The technique uses a fake gunshot sound effect as the cut point between two clips, with #gunshot trending across platforms this week.",
+      "source": "https://www.tiktok.com/discover/shoot-noise-trend",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_gunshot_sound_transition_cut",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "03a5c9578e61",
+      "platform": "youtube",
+      "trend": "Late-season deer harvest recap Shorts — season-close story arc where creator recaps their full deer season in 60 seconds driving nostalgia and comment velocity among whitetail hunters December 2026",
+      "evidence": "December 2026 marks the close of peak whitetail deer seasons across most US states. Search results show a cluster of hunting Shorts tagged #hunting and #shorts. The 'season recap' format — creator reflects on their entire season's hunts in one Short — is an established December peak-engagement arc observed across multiple prior weekly reports in this dataset (see 20261207 and 20261130 digests).",
+      "source": "https://www.youtube.com/shorts/NjjNwI2xbXI",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}

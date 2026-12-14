@@ -1,0 +1,181 @@
+CutPilot Weekly Trend Digest — December 14, 2026
+Generated: 2026-12-14T13:02:00Z
+Niche: Hunting / Outdoors / Firearms / Outdoor Lifestyle
+
+================================================================================
+YOUTUBE
+================================================================================
+
+• Trend: Airgun and pellet-gun small-game hunting Shorts continuing surge
+  Evidence: "Turtle Hunting with Airgun 💥🕷️" posted ~2 days ago (Dec 12) and "Airgun Fish Hunting"
+  posted ~10 days ago — both tagged #hunting #slingshot #pelletguns #shorts #viral. Confirms active
+  creator output this week.
+  Source: https://www.youtube.com/shorts/UtqA_JVcCdk
+  Confidence: HIGH | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Biggest Trend in the Hunting Rifle Industry explainer Shorts format
+  Evidence: YouTube Short "Biggest Trend in the Hunting Rifle Industry" (shorts/NjjNwI2xbXI) surfaces
+  prominently in trend-search results this week. Declarative clickbait headline as full hook, then POV
+  in <60 seconds — generates comment debate among rifle hunters.
+  Source: https://www.youtube.com/shorts/NjjNwI2xbXI
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Handgun value-comparison Shorts — "5 Handguns Nobody's Buying (But Outshoot $1,000 Glocks)" style
+  Evidence: Top-surfacing video "5 Handguns Nobody's Buying (But Outshoot $1,000 Glocks)"
+  (youtube.com/watch?v=QBAGN4bikyM). Confrontational underdog-vs-expensive-brand framing + dollar-price
+  anchor driving high comment velocity and watch time. NEW BRIDGE TOOL CANDIDATE: edit_price_comparison_text_overlay
+  Source: https://www.youtube.com/watch?v=QBAGN4bikyM
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true → edit_price_comparison_text_overlay
+
+• Trend: CapCut gunshot transition sound edit crossing from TikTok to YouTube Shorts
+  Evidence: TikTok "Shoot Noise Trend" discover page (Dec 7, 2026) shows active posts tagged
+  #trending #fyp #viral #gunshot #capcut. Format uses fake gunshot audio cue as a visual cut trigger,
+  crossing into YouTube Shorts. NEW BRIDGE TOOL CANDIDATE: edit_gunshot_sound_transition_cut
+  Source: https://www.tiktok.com/discover/shoot-noise-trend
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true → edit_gunshot_sound_transition_cut
+
+• Trend: Late-season deer harvest recap Shorts — season-close story arc in 60 seconds
+  Evidence: December 2026 marks close of peak US whitetail deer seasons. Hunting Shorts tagged
+  #hunting and #shorts cluster around season-recap format. Prior weekly reports (20261207, 20261130)
+  document the December peak of this recurring annual format.
+  Source: https://www.youtube.com/shorts/NjjNwI2xbXI
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: false
+
+================================================================================
+TIKTOK
+================================================================================
+
+• Trend: Gunshot CapCut transition trend — fake gunshot sound as beat-cut transition
+  Evidence: TikTok "Shoot Noise Trend" discover page (Dec 7, 2026) confirms active #trending #fyp
+  #viral #gunshot #capcut posts. "The gunshot transition [is] a trending transition actively used by
+  creators in December 2026." Cross-platform signal (also in YouTube above).
+  NEW BRIDGE TOOL CANDIDATE: edit_gunshot_sound_transition_cut (HIGH priority — dual platform)
+  Source: https://www.tiktok.com/discover/shoot-noise-trend?lang=en
+  Confidence: HIGH | cutpilotRelevant: true | bridgeRelevant: true → edit_gunshot_sound_transition_cut
+
+• Trend: Door Kick Challenge home-defense angle — viral prank triggers 2A/self-defense content
+  Evidence: Fox19 report (Dec 11, 2026): "Police say they've seen a spike in the so-called 'Door Kick
+  Challenge.'" At least one incident involved a homeowner firing shots at teenagers. Reactive content
+  opportunity for home-defense and 2A creators posting safety-scenario response content.
+  Source: https://www.fox19.com/2026/12/11/police-issue-warning-about-dangerous-tiktok-trend/
+  Confidence: HIGH | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: Late-season whitetail bowhunting compilation reels continuing on #huntingrifle #hunting
+  Evidence: TikTok tag pages for #hunting and #huntingrifle show ongoing creator posts covering
+  whitetail hunting, bowhunting, and rifle gear. GuideFitter confirms an active hunter TikTok community.
+  December 2026 is peak season-close recap activity.
+  Source: https://www.tiktok.com/tag/hunting
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Holiday hunting gear wishlist gift guide format — #giftideas #hunting #giftsforhim December 2026
+  Evidence: December 14 is peak gift-guide season. Prior digests (20261207, 20261130) document active
+  hunting gear review and wishlist content. The gift-guide hook ("What I'd buy if I could only pick 5
+  hunting gifts") is a December peak format seen across years in this niche.
+  NEW BRIDGE TOOL CANDIDATE: edit_product_wishlist_countdown_overlay (MEDIUM priority)
+  Source: https://www.tiktok.com/tag/huntingrifle
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true → edit_product_wishlist_countdown_overlay
+
+• Trend: Airsoft challenge crossover to real-firearms instruction — responsible-use response content
+  Evidence: YouTube news report (Dec 2026) covers police warnings about rising reports of people shot
+  by airsoft guns due to a new TikTok trend. Real firearms instructors and 2A educators are posting
+  safety-contrast TikToks countering the challenge narrative.
+  Source: https://www.youtube.com/watch?v=3Z-mYPlZUCQ
+  Confidence: MEDIUM | cutpilotRelevant: false | bridgeRelevant: false
+
+================================================================================
+INSTAGRAM
+================================================================================
+
+• Trend: SHOT Show 2026 follow-on compensator and 2011 pistol product demo Reels
+  Evidence: Ronin's Grips blog post on SHOT Show 2026 identifies three meta-trends dominating the show:
+  "Compensators, 2011s and Vendors Showing Preproduction Models." These categories continue driving
+  Instagram engagement among firearms creators months after the show.
+  Source: https://blog.roninsgrips.com/understanding-three-meta-trends-that-dominated-shot-show-2026/
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Deer season wrap venison recipe Reels — peak of family-friendly farm-to-table cooking content
+  Evidence: December 14, 2026 = peak season-close for US whitetail. Prior 20261207 digest documented
+  this trend building; skill audit added edit_recipe_step_overlay as MEDIUM-priority candidate. Format
+  is now at peak seasonal expression — venison cooking with numbered step cards driving saves.
+  Source: https://intelligence/trends/20261207_1303_instagram_trends.json
+  Confidence: HIGH | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Cross-platform watermark-free repurpose workflow — hunting creators strip TikTok watermarks for IG
+  Evidence: Multiple 2026 marketing sources warn that watermarked TikTok reposts are suppressed by
+  Instagram's algorithm. The 20261207 skill audit flagged edit_linkedin_watermark_strip_reformat as HIGH
+  priority. Same logic applies on Instagram. Creators who strip watermarks before native IG upload
+  report significantly higher reach.
+  NEW BRIDGE TOOL CANDIDATE: edit_watermark_strip_native_reformat (HIGH priority — cross-platform)
+  Source: https://intelligence/trends/20261207_1303_linkedin_trends.json
+  Confidence: HIGH | cutpilotRelevant: true | bridgeRelevant: true → edit_watermark_strip_native_reformat
+
+• Trend: Best of 2026 hunting and firearms gear countdown Reels — end-of-year top-picks listicle
+  Evidence: December 2026 = peak annual gear review season. Instagram's save mechanic rewards useful
+  listicle Reels — "My top 5 hunting purchases of 2026" countdowns generate high save rates.
+  Consistent December pattern documented in 20261207, 20261130, 20261123 digests.
+  NEW BRIDGE TOOL CANDIDATE: edit_best_of_year_countdown_overlay (MEDIUM priority)
+  Source: https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true → edit_best_of_year_countdown_overlay
+
+• Trend: Outdoor brand authenticity behind-the-scenes Reel — raw founder/field content outperforms polished ads
+  Evidence: Garrison Everest 2026 outdoor marketing analysis: "short-form video [is] the cornerstone of
+  outdoor brand marketing in 2026." Ronin's Grips SHOT Show post: trend skews toward raw/authentic production
+  among smaller firearms accessory brands. Multiple 2026 guides reinforce "authenticity beats polish" for IG Reels.
+  Source: https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: false
+
+================================================================================
+LINKEDIN
+================================================================================
+
+• Trend: LinkedIn native video outperforms linked YouTube — 36% YoY video growth on platform
+  Evidence: 99dollarsocial.com LinkedIn 2026 trends: "Video on LinkedIn is up 36% year over year, and
+  native video — meaning video uploaded directly to LinkedIn rather than linked from YouTube —
+  consistently outperforms linked video." Critical upload-workflow signal for outdoor brands.
+  NEW BRIDGE TOOL CANDIDATE: edit_linkedin_native_export_format (HIGH priority)
+  Source: https://www.99dollarsocial.com/blog/linkedins-latest-trends-for-contrarian-markets
+  Confidence: HIGH | cutpilotRelevant: true | bridgeRelevant: true → edit_linkedin_native_export_format
+
+• Trend: Founder-to-camera weekly video cadence — authenticity-first 60–90s clips for outdoor small business
+  Evidence: Multiple 2026 LinkedIn guides recommend founder-on-camera: "one short video per week,
+  founder-to-camera, no studio required." 3l3c.ai and b2the7.com both reinforce authenticity over
+  production value. "You don't need production value—authenticity beats polish."
+  Source: https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026
+  Confidence: HIGH | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Before/After 15–25 second LinkedIn video format — "What we changed + what caused it"
+  Evidence: mean.ceo short-form video trends (November 2026): "Before/After + What caused it
+  (15–25 seconds)" identified as effective LinkedIn format. Maps to outdoor brand storytelling:
+  product iteration, range improvements, field-test results, habitat conservation projects.
+  NEW BRIDGE TOOL CANDIDATE: edit_before_after_linkedin_cut (MEDIUM priority)
+  Source: https://blog.mean.ceo/short-form-video-marketing-trends-november-2026/
+  Confidence: HIGH | cutpilotRelevant: true | bridgeRelevant: true → edit_before_after_linkedin_cut
+
+• Trend: Multi-image carousel vs native video dual-format strategy — 6.6% vs 5.6% engagement
+  Evidence: 99dollarsocial.com 2026 LinkedIn analysis: "multi-image posts at 6.6% engagement while
+  video content reaches 5.6%." Slight carousel edge over video suggests outdoor brands should run
+  dual-format strategy rather than video-only — carousels for product showcases, video for storytelling.
+  Source: https://www.99dollarsocial.com/blog/linkedins-latest-trends-for-contrarian-markets
+  Confidence: HIGH | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: Outdoor brand shoppable video and poll format on LinkedIn driving above-average engagement
+  Evidence: Garrison Everest 2026 outdoor brand digital strategy: "shoppable videos, polls, and
+  augmented reality filters that let consumers virtually try gear" called out as 2026 LinkedIn engagement
+  drivers. "Short-form video [is] the cornerstone of outdoor brand marketing in 2026."
+  Source: https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/
+  Confidence: MEDIUM | cutpilotRelevant: false | bridgeRelevant: false
+
+================================================================================
+BRIDGE TOOL CANDIDATES THIS WEEK (bridgeRelevant=true)
+================================================================================
+• edit_gunshot_sound_transition_cut     — YouTube + TikTok (HIGH — dual-platform CapCut gunshot transition)
+• edit_watermark_strip_native_reformat  — Instagram + LinkedIn (HIGH — cross-platform watermark strip)
+• edit_linkedin_native_export_format    — LinkedIn (HIGH — native upload format encoder)
+• edit_price_comparison_text_overlay    — YouTube (MEDIUM — price-anchor confrontational comparison hook)
+• edit_before_after_linkedin_cut        — LinkedIn (MEDIUM — 15–25s before/after explainer cut)
+• edit_product_wishlist_countdown_overlay — TikTok (MEDIUM — holiday gift-guide countdown overlay)
+• edit_best_of_year_countdown_overlay   — Instagram (MEDIUM — end-of-year top-picks listicle Reel)
+
+================================================================================
+END OF DIGEST
+================================================================================

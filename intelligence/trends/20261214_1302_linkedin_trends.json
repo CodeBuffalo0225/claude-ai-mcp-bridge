@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "linkedin",
+  "generatedAt": "2026-12-14T13:02:00Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "5f696031a3fc",
+      "platform": "linkedin",
+      "trend": "LinkedIn native video outperforms linked YouTube — outdoor brands posting video directly to LinkedIn see 36 percent YoY video growth advantage over external links in 2026",
+      "evidence": "A 99dollarsocial.com LinkedIn trends piece for 2026 states LinkedIn video is up 36% year over year and that native video consistently outperforms linked video. 'Video on LinkedIn is up 36% year over year, and native video — meaning video uploaded directly to LinkedIn rather than linked from YouTube — consistently outperforms linked video.' This is a critical upload-workflow signal for outdoor and firearms brand accounts.",
+      "source": "https://www.99dollarsocial.com/blog/linkedins-latest-trends-for-contrarian-markets",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_linkedin_native_export_format",
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "1f0a5e748596",
+      "platform": "linkedin",
+      "trend": "Founder-to-camera weekly video cadence for outdoor small business — authenticity-first 60 to 90 second founder clips without studio production driving engagement for small outdoor and firearms brand accounts LinkedIn 2026",
+      "evidence": "Multiple 2026 LinkedIn small-business guides recommend a founder-on-camera approach: 'one short video per week, founder-to-camera, no studio required.' A 3l3c.ai social trends post and a b2the7.com LinkedIn trends piece both reinforce authenticity over production value as the dominant 2026 signal. 'You don't need production value—authenticity beats polish' is the repeated 2026 theme for LinkedIn video strategy.",
+      "source": "https://www.b2the7.com/news-blog/linkedin-trends-small-business-2026",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "6b3eaf469f82",
+      "platform": "linkedin",
+      "trend": "Before and After 15 to 25 second LinkedIn video format — 'What we changed + what caused it' short-form explainer for outdoor product development or conservation topics driving shares among small business owners 2026",
+      "evidence": "A mean.ceo short-form video marketing trends post from November 2026 specifically identifies a before/after format as effective for LinkedIn: 'Before/After + What caused it (15–25 seconds).' This maps directly to outdoor brand storytelling (product iteration, range improvements, field-test results, habitat conservation projects) and aligns with LinkedIn's professional audience expectation for outcome-focused content.",
+      "source": "https://blog.mean.ceo/short-form-video-marketing-trends-november-2026/",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_before_after_linkedin_cut",
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "94efa107fdf5",
+      "platform": "linkedin",
+      "trend": "Multi-image carousel vs native video dual-format strategy — outdoor brands combining multi-image posts at 6.6 percent engagement with native video at 5.6 percent for maximum LinkedIn reach in 2026",
+      "evidence": "A 99dollarsocial.com 2026 LinkedIn trends analysis reports: 'multi-image posts at 6.6% engagement while video content reaches 5.6%.' The slight carousel edge over video suggests outdoor brands should run a dual-format strategy rather than video-only, using carousels for product showcases and native video for storytelling. This is an actionable LinkedIn strategy insight for small outdoor brands in December 2026.",
+      "source": "https://www.99dollarsocial.com/blog/linkedins-latest-trends-for-contrarian-markets",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "1eaa86a44e1d",
+      "platform": "linkedin",
+      "trend": "Outdoor brand shoppable video and poll format on LinkedIn — AR gear try-on previews and viewer-poll posts driving above-average engagement for outdoor small business accounts December 2026",
+      "evidence": "A Garrison Everest 2026 outdoor brand digital strategy analysis calls out 'shoppable videos, polls, and augmented reality filters that let consumers virtually try gear' as 2026 LinkedIn engagement drivers. 'Short-form video [is] the cornerstone of outdoor brand marketing in 2026.' Poll posts and shoppable video formats are specifically cited as levers for outdoor and firearms accessory brands seeking above-baseline engagement.",
+      "source": "https://www.garrisoneverest.com/outdoor-industry-marketing/outdoor-brand-marketing-predictions-and-digital-strategies-for-2026/",
+      "firstSeen": "2026-12-14T13:02:00Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    }
+  ]
+}
