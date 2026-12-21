@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "linkedin",
+  "generatedAt": "2026-12-21T13:03:50Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "ff0dacd8cca9",
+      "platform": "linkedin",
+      "trend": "Short-form video is LinkedIn's fastest-growing content category",
+      "evidence": "Digiday reports short-form video is the fastest-growing content category on LinkedIn; ContentGrip separately reports \"LinkedIn video sees 36% growth\" (early 2025 figure).",
+      "source": "https://digiday.com/media/linkedins-video-push-appears-to-be-working-in-2025/?lang=th",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "d604625d7bb4",
+      "platform": "linkedin",
+      "trend": "30-90 second vertical LinkedIn video with burned-in subtitles",
+      "evidence": "Visla: short-form feed video runs about 30 to 90 seconds, should be shot or exported vertically, and needs subtitles since most people watch LinkedIn video without sound.",
+      "source": "https://www.visla.us/blog/?p=6715",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "d28a0798335d",
+      "platform": "linkedin",
+      "trend": "Short-form as the 'front door' for small businesses, posting 2-3 times weekly",
+      "evidence": "99 Dollar Social calls short-form video the front door for 2026 and recommends posting two or three times a week (vendor blog).",
+      "source": "https://www.99dollarsocial.com/blog/linkedins-latest-trends-for-contrarian-markets",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "cc1ca7b822e2",
+      "platform": "linkedin",
+      "trend": "Quick how-tos and gear highlights suit short-form for outdoor brands",
+      "evidence": "AFFTA (fly fishing industry) summary of Sprout Social: quick how-tos and gear highlights suit short-form video; trip stories and conservation content better on long-form.",
+      "source": "https://members.affta.org/blog/Details/what-the-social-media-landscape-looks-like-in-2026-and-what-it-means-for-your-business-332502",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "ea68c43702e9",
+      "platform": "linkedin",
+      "trend": "LinkedIn pushing 'short and snappy' TikTok-style video",
+      "evidence": "Tech.co headline: 'LinkedIn Takes on TikTok With Short and Snappy Videos' (title only; body not retrieved).",
+      "source": "https://tech.co/news/linkedin-tiktok-short-snappy-videos",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+CutPilot Weekly Trend Digest — 21 Dec 2026
+Generated: 2026-12-21T13:03:50Z
+Niche: Hunting / Outdoors / Firearms / Outdoor Lifestyle
+NOTE: WebSearch returned mostly undated/older background material this week; most signals are LOW confidence.
+
+============================================================
+YOUTUBE
+============================================================
+
+• Trend: Reply-to-anti-hunting-comment Shorts as a viral hook format
+  Evidence: "allows me to respond to anti-hunting comments in a productive, highly visible way that has the potential to go viral if it touches the right nerve"
+  Source: https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: true → edit_comment_reply_overlay
+
+• Trend: Vintage and limited-edition handgun/revolver Shorts rank among top-viewed firearms Shorts
+  Evidence: GUNS Magazine reports Shorts featuring "vintage and limited-edition handguns and revolvers also rank among the most viewed" on its channel (search-result summary, undated).
+  Source: https://shootingindustry.com/discover/5-lessons-weve-learned-about-growing-a-youtube-channel/
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: YouTube Shorts scale: reported 70 billion daily views, raising competition for hunting/firearms creators
+  Evidence: "YouTube Shorts is now averaging over 70 billion daily views" (search-result summary of GUNS Magazine piece, undated).
+  Source: https://shootingindustry.com/discover/5-lessons-weve-learned-about-growing-a-youtube-channel/
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: AI-generated hunting personas appearing on YouTube
+  Evidence: Outdoor Life coverage of an AI-generated hunting persona notes "the AI is being trained and the content is sharpening as time goes on" (circa Oct 2025).
+  Source: https://www.outdoorlife.com/hunting/ai-generated-hunting-video.md
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: YouTube firearms-content policy risk: June 18 policy update, no outright ban
+  Evidence: Outdoor Life: YouTube's latest firearms policy update "went into effect two weeks later on June 18" (2024 article; headline: YouTube hasn't banned firearms content 'at least not yet'). No newer change found.
+  Source: https://www.outdoorlife.com/guns/youtube-firearms-content-ban/
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+============================================================
+TIKTOK
+============================================================
+
+• Trend: Golf-derived 'Whackfuq' sound synced to the moment of the shot in hunting clips
+  Evidence: Guidefitter: hunters adopted the sound and "incorporated it into the very moment they fire at game animals" (search-result summary, undated).
+  Source: https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: true → edit_sound_sync_shot_cut
+
+• Trend: TikTok weapons policy forces firearm-free or masked visuals
+  Evidence: Media Matters describes a policy that "prohibits the depiction, promotion, or trade of firearms, ammunition, firearm accessories, or explosive weapons" (undated; moderation reported inconsistent).
+  Source: https://www.mediamatters.org/tiktok/tiktok-teaching-teens-how-build-fully-automatic-rifles-and-make-hollow-point-ammunition?page=51
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: true → edit_firearm_visibility_mask
+
+• Trend: Hunting hashtag pages (#hunting, #deer) dominated by off-niche viral videos
+  Evidence: Hooked trend pages for 2026 "mostly show hashtags like #hunting and #deer" with top examples often unrelated to hunting (e.g. a deer encounter on a run, a dog-mom video).
+  Source: https://www.hooked.so/trends/tiktok/fishing_hunting
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: Outdoor-lifestyle crossover: casual wildlife-encounter clips outperform hunting-specific content
+  Evidence: Hooked's top 'Fishing & Hunting' examples include "a deer encounter on a run" rather than hunts (search-result summary).
+  Source: https://www.hooked.so/viral-videos/tiktok/fishing_hunting
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: Mid-size hunting creators (Bowhuntbros ~321.6K, Allie D'Andrea ~167.3K) as 2026 TikTok reference accounts
+  Evidence: Feedspot's 2026 hunting TikTok list names Bowhuntbros (~321.6K followers) and Allie D'Andrea (~167.3K). Follower snapshot, not weekly virality.
+  Source: https://creators.feedspot.com/hunting_tiktok_influencers/
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+============================================================
+INSTAGRAM
+============================================================
+
+• Trend: Range clips cut to music in Reels by gun creators
+  Evidence: Yahoo/AOL report describes a Florida shooter who posts range clips on Instagram Reels, "shot to music" (undated).
+  Source: https://ca.news.yahoo.com/newest-class-gun-influencers-show-122918736.html
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: true → edit_beat_synced_range_cut
+
+• Trend: Elk hunting post removed as 'gun sales promotion' — caption wording and product-free framing matter
+  Evidence: Free Range American: account removed over an elk hunting post; Instagram said the post was a promotion of gun sales; restored after about eight days (search-result summary).
+  Source: https://freerangeamerican.us/?p=62172
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Weekly 'trending hunting social posts' roundups from NSSF Let's Go Hunting
+  Evidence: Let's Go Hunting publishes '10 Trending Hunting Social Media Posts This Week' roundups (found editions are 2024-2025, none current).
+  Source: https://letsgohunting.org/resources/articles/big-game/10-trending-hunting-social-media-posts-this-week-2
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: Reels as a hunting-gear promotion channel
+  Evidence: POMA article titled 'how to use instagram reels to promote hunting gear' (title only; body not retrieved).
+  Source: https://professionaloutdoormedia.org/biz-tips/how-to-use-instagram-reels-to-promote-hunting-gear
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: Hunting video censorship pushes creators toward workaround sounds/formats
+  Evidence: Guidefitter: hunting videos often struggle with platform censorship (search-result summary, undated).
+  Source: https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+
+============================================================
+LINKEDIN
+============================================================
+
+• Trend: Short-form video is LinkedIn's fastest-growing content category
+  Evidence: Digiday reports short-form video is the fastest-growing content category on LinkedIn; ContentGrip separately reports "LinkedIn video sees 36% growth" (early 2025 figure).
+  Source: https://digiday.com/media/linkedins-video-push-appears-to-be-working-in-2025/?lang=th
+  Confidence: HIGH | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: 30-90 second vertical LinkedIn video with burned-in subtitles
+  Evidence: Visla: short-form feed video runs about 30 to 90 seconds, should be shot or exported vertically, and needs subtitles since most people watch LinkedIn video without sound.
+  Source: https://www.visla.us/blog/?p=6715
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: Short-form as the 'front door' for small businesses, posting 2-3 times weekly
+  Evidence: 99 Dollar Social calls short-form video the front door for 2026 and recommends posting two or three times a week (vendor blog).
+  Source: https://www.99dollarsocial.com/blog/linkedins-latest-trends-for-contrarian-markets
+  Confidence: MEDIUM | cutpilotRelevant: false | bridgeRelevant: false
+
+• Trend: Quick how-tos and gear highlights suit short-form for outdoor brands
+  Evidence: AFFTA (fly fishing industry) summary of Sprout Social: quick how-tos and gear highlights suit short-form video; trip stories and conservation content better on long-form.
+  Source: https://members.affta.org/blog/Details/what-the-social-media-landscape-looks-like-in-2026-and-what-it-means-for-your-business-332502
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: false
+
+• Trend: LinkedIn pushing 'short and snappy' TikTok-style video
+  Evidence: Tech.co headline: 'LinkedIn Takes on TikTok With Short and Snappy Videos' (title only; body not retrieved).
+  Source: https://tech.co/news/linkedin-tiktok-short-snappy-videos
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false

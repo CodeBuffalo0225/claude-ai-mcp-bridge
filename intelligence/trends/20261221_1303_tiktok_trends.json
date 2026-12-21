@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "tiktok",
+  "generatedAt": "2026-12-21T13:03:50Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "c5b5fa8820a0",
+      "platform": "tiktok",
+      "trend": "Golf-derived 'Whackfuq' sound synced to the moment of the shot in hunting clips",
+      "evidence": "Guidefitter: hunters adopted the sound and \"incorporated it into the very moment they fire at game animals\" (search-result summary, undated).",
+      "source": "https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_sound_sync_shot_cut",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "e15303c9e711",
+      "platform": "tiktok",
+      "trend": "TikTok weapons policy forces firearm-free or masked visuals",
+      "evidence": "Media Matters describes a policy that \"prohibits the depiction, promotion, or trade of firearms, ammunition, firearm accessories, or explosive weapons\" (undated; moderation reported inconsistent).",
+      "source": "https://www.mediamatters.org/tiktok/tiktok-teaching-teens-how-build-fully-automatic-rifles-and-make-hollow-point-ammunition?page=51",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_firearm_visibility_mask",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "12c8da120a8d",
+      "platform": "tiktok",
+      "trend": "Hunting hashtag pages (#hunting, #deer) dominated by off-niche viral videos",
+      "evidence": "Hooked trend pages for 2026 \"mostly show hashtags like #hunting and #deer\" with top examples often unrelated to hunting (e.g. a deer encounter on a run, a dog-mom video).",
+      "source": "https://www.hooked.so/trends/tiktok/fishing_hunting",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "677a94525dda",
+      "platform": "tiktok",
+      "trend": "Outdoor-lifestyle crossover: casual wildlife-encounter clips outperform hunting-specific content",
+      "evidence": "Hooked's top 'Fishing & Hunting' examples include \"a deer encounter on a run\" rather than hunts (search-result summary).",
+      "source": "https://www.hooked.so/viral-videos/tiktok/fishing_hunting",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "f3d97ee5f144",
+      "platform": "tiktok",
+      "trend": "Mid-size hunting creators (Bowhuntbros ~321.6K, Allie D'Andrea ~167.3K) as 2026 TikTok reference accounts",
+      "evidence": "Feedspot's 2026 hunting TikTok list names Bowhuntbros (~321.6K followers) and Allie D'Andrea (~167.3K). Follower snapshot, not weekly virality.",
+      "source": "https://creators.feedspot.com/hunting_tiktok_influencers/",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    }
+  ]
+}

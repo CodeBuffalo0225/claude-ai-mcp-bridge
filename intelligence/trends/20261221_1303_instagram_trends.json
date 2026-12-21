@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "instagram",
+  "generatedAt": "2026-12-21T13:03:50Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "151882ef913f",
+      "platform": "instagram",
+      "trend": "Range clips cut to music in Reels by gun creators",
+      "evidence": "Yahoo/AOL report describes a Florida shooter who posts range clips on Instagram Reels, \"shot to music\" (undated).",
+      "source": "https://ca.news.yahoo.com/newest-class-gun-influencers-show-122918736.html",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_beat_synced_range_cut",
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "fe63df7a5909",
+      "platform": "instagram",
+      "trend": "Elk hunting post removed as 'gun sales promotion' — caption wording and product-free framing matter",
+      "evidence": "Free Range American: account removed over an elk hunting post; Instagram said the post was a promotion of gun sales; restored after about eight days (search-result summary).",
+      "source": "https://freerangeamerican.us/?p=62172",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "3262c3715fea",
+      "platform": "instagram",
+      "trend": "Weekly 'trending hunting social posts' roundups from NSSF Let's Go Hunting",
+      "evidence": "Let's Go Hunting publishes '10 Trending Hunting Social Media Posts This Week' roundups (found editions are 2024-2025, none current).",
+      "source": "https://letsgohunting.org/resources/articles/big-game/10-trending-hunting-social-media-posts-this-week-2",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "07a64ca13f0c",
+      "platform": "instagram",
+      "trend": "Reels as a hunting-gear promotion channel",
+      "evidence": "POMA article titled 'how to use instagram reels to promote hunting gear' (title only; body not retrieved).",
+      "source": "https://professionaloutdoormedia.org/biz-tips/how-to-use-instagram-reels-to-promote-hunting-gear",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "39e900a18720",
+      "platform": "instagram",
+      "trend": "Hunting video censorship pushes creators toward workaround sounds/formats",
+      "evidence": "Guidefitter: hunting videos often struggle with platform censorship (search-result summary, undated).",
+      "source": "https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral Instagram Reels trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "youtube",
+  "generatedAt": "2026-12-21T13:03:50Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "96400d1541ad",
+      "platform": "youtube",
+      "trend": "Reply-to-anti-hunting-comment Shorts as a viral hook format",
+      "evidence": "\"allows me to respond to anti-hunting comments in a productive, highly visible way that has the potential to go viral if it touches the right nerve\"",
+      "source": "https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_comment_reply_overlay",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "d1a99f008a8c",
+      "platform": "youtube",
+      "trend": "Vintage and limited-edition handgun/revolver Shorts rank among top-viewed firearms Shorts",
+      "evidence": "GUNS Magazine reports Shorts featuring \"vintage and limited-edition handguns and revolvers also rank among the most viewed\" on its channel (search-result summary, undated).",
+      "source": "https://shootingindustry.com/discover/5-lessons-weve-learned-about-growing-a-youtube-channel/",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "5372450b2eff",
+      "platform": "youtube",
+      "trend": "YouTube Shorts scale: reported 70 billion daily views, raising competition for hunting/firearms creators",
+      "evidence": "\"YouTube Shorts is now averaging over 70 billion daily views\" (search-result summary of GUNS Magazine piece, undated).",
+      "source": "https://shootingindustry.com/discover/5-lessons-weve-learned-about-growing-a-youtube-channel/",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "66068de59046",
+      "platform": "youtube",
+      "trend": "AI-generated hunting personas appearing on YouTube",
+      "evidence": "Outdoor Life coverage of an AI-generated hunting persona notes \"the AI is being trained and the content is sharpening as time goes on\" (circa Oct 2025).",
+      "source": "https://www.outdoorlife.com/hunting/ai-generated-hunting-video.md",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "6c1ba05ef188",
+      "platform": "youtube",
+      "trend": "YouTube firearms-content policy risk: June 18 policy update, no outright ban",
+      "evidence": "Outdoor Life: YouTube's latest firearms policy update \"went into effect two weeks later on June 18\" (2024 article; headline: YouTube hasn't banned firearms content 'at least not yet'). No newer change found.",
+      "source": "https://www.outdoorlife.com/guns/youtube-firearms-content-ban/",
+      "firstSeen": "2026-12-21T13:03:50Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}
