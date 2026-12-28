@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "tiktok",
+  "generatedAt": "2026-12-28T13:08:52Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "da8a8282dcd8",
+      "platform": "tiktok",
+      "trend": "'Whackfuq' golf-sound script synced to the moment of the shot in hunting clips",
+      "evidence": "the Whackfuq script, which has gone viral, and some hunters have incorporated it into the very moment they fire at game animals",
+      "source": "https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_sound_sync_shot_cut",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "076071056748",
+      "platform": "tiktok",
+      "trend": "Firearm-free / masked visuals to survive TikTok weapons moderation",
+      "evidence": "its censorship of firearms and dead animals makes it a platform to be boycotted or at least ignored, while arguing the reach is still worth using",
+      "source": "https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_firearm_visibility_mask",
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "0eae9a84266f",
+      "platform": "tiktok",
+      "trend": "Heavy firearm-content saturation with vague policy enforcement",
+      "evidence": "TikTok is heavily saturated with firearm content, and that its firearm policies appear to be vague and contradictory.",
+      "source": "https://www.mediamatters.org/tiktok/tiktok-teaching-teens-how-build-fully-automatic-rifles-and-make-hollow-point-ammunition",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "8a9eab30e5ee",
+      "platform": "tiktok",
+      "trend": "Hunting creator discovery lists driving collab/duet-style content",
+      "evidence": "Top 10 Hunting TikTok Influencers in 2026",
+      "source": "https://creators.feedspot.com/hunting_tiktok_influencers/",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    },
+    {
+      "id": "48df2aa45ca2",
+      "platform": "tiktok",
+      "trend": "Gun-creator influencer growth incl. young creators",
+      "evidence": "Top 70 Gun TikTok Influencers in 2026",
+      "source": "https://creators.feedspot.com/gun_tiktok_influencers",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral TikTok trends hunting outdoors firearms creators this week 2026"
+    }
+  ]
+}

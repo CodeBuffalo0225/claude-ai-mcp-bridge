@@ -1,0 +1,109 @@
+CUTPILOT WEEKLY TREND DIGEST — 20261228
+Note: web search returned thin/dated results this week; most signals are LOW/MEDIUM confidence.
+
+============================================================
+YOUTUBE
+============================================================
+• Hunting/firearms Shorts as bite-sized info and update content from gunfluencers
+  Evidence: "A summer 2025 guide says YouTube Shorts are a great way for gunfluencers to get bite-sized info and updates to their audience."
+  Source: https://gundalorium.com/?p=122719
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+• Age-restriction-safe firearm Shorts (policy-driven framing, avoiding automatic/homemade weapon visuals)
+  Evidence: "After a June 2024 update, the company's policy requires content showing automatic weapons, homemade firearms, or certain accessories to be age restricted to logged-in users over 18."
+  Source: https://www.tubefilter.com/2024/10/25/weekly-rundown-gun-creators-kurzgesagt-lunchly/
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true
+• Creators weighing platform migration as YouTube firearms policy tightens
+  Evidence: "Tubefilter reported that at least four channels in YouTube's firearms community announced moves to new platforms in response."
+  Source: https://www.tubefilter.com/2024/10/25/weekly-rundown-gun-creators-kurzgesagt-lunchly/
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+• Josh Bowman 'Viral Hunts' style hunt-highlight compilations
+  Evidence: "Social media superstar, Josh Bowman, joins the studio to discuss his hunts on a 2025 DirecTV listing"
+  Source: https://www.directv.com/guide/SPORT/Viral-Outdoors-Josh-Bowmans-Viral-Hunts-d0acf14f-2717-435b-51a1-b7fe985f5422
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+• Shorts as the top-of-funnel for GunTube long-form channels
+  Evidence: "YouTube Shorts are a great way for gunfluencers to get bite-sized info and updates to their audience."
+  Source: https://gundalorium.com/?p=122719
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: true
+
+============================================================
+TIKTOK
+============================================================
+• 'Whackfuq' golf-sound script synced to the moment of the shot in hunting clips
+  Evidence: "the Whackfuq script, which has gone viral, and some hunters have incorporated it into the very moment they fire at game animals"
+  Source: https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true
+• Firearm-free / masked visuals to survive TikTok weapons moderation
+  Evidence: "its censorship of firearms and dead animals makes it a platform to be boycotted or at least ignored, while arguing the reach is still worth using"
+  Source: https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true
+• Heavy firearm-content saturation with vague policy enforcement
+  Evidence: "TikTok is heavily saturated with firearm content, and that its firearm policies appear to be vague and contradictory."
+  Source: https://www.mediamatters.org/tiktok/tiktok-teaching-teens-how-build-fully-automatic-rifles-and-make-hollow-point-ammunition
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+• Hunting creator discovery lists driving collab/duet-style content
+  Evidence: "Top 10 Hunting TikTok Influencers in 2026"
+  Source: https://creators.feedspot.com/hunting_tiktok_influencers/
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+• Gun-creator influencer growth incl. young creators
+  Evidence: "Top 70 Gun TikTok Influencers in 2026"
+  Source: https://creators.feedspot.com/gun_tiktok_influencers
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+============================================================
+INSTAGRAM
+============================================================
+• Range clips cut to music in Reels by gun-creator families
+  Evidence: "a family of shooters whose kids post Instagram Reels of target shooting synced to music"
+  Source: https://ca.news.yahoo.com/newest-class-gun-influencers-show-122918736.html
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: true
+• Humor-driven 'Whackfuq' hunting shot-moment edits crossing to Reels
+  Evidence: "the Whackfuq script, which has gone viral, and some hunters have incorporated it into the very moment they fire at game animals"
+  Source: https://guidefitter.com/blog/hunters-on-tiktok-by-fisher-neal
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+• Elk/hunting post takedown risk — caption wording that avoids 'gun sales' flags
+  Evidence: "One outdoorsman's account was suspended after an auto-generated message claimed his elk hunting post was a promotion of gun sales."
+  Source: https://outdoorlife.com/opinion/should-hunters-shooters-give-up-social-media
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+• Reels used to promote hunting gear (product-demo Reels)
+  Evidence: "how to use instagram reels to promote hunting gear"
+  Source: https://professionaloutdoormedia.org/biz-tips/how-to-use-instagram-reels-to-promote-hunting-gear
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+• Weekly 'trending hunting posts' roundup format driving repost/curation content
+  Evidence: "10 Trending Hunting Social Media Posts This Week"
+  Source: https://letsgohunting.org/resources/articles/big-game/10-trending-hunting-social-media-posts-this-week-2
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+============================================================
+LINKEDIN
+============================================================
+• Short vertical video under 90 seconds outperforms on LinkedIn
+  Evidence: "Short-form vertical video (under 90 seconds) is performing best."
+  Source: https://www.visla.us/blog/?p=6715
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true
+• Video uploads up 30%+ YoY as LinkedIn pushes short video
+  Evidence: "Video uploads on the platform have increased over 30% year-over-year"
+  Source: https://digiday.com/marketing/linkedins-video-push-appears-to-be-working-in-2025/
+  Confidence: HIGH | cutpilotRelevant: false | bridgeRelevant: false
+• Vertical-first export with always-on subtitles
+  Evidence: "If you're creating content specifically for LinkedIn's short-form feed, shoot or export vertical first. And you should always add subtitles. Most people watch LinkedIn video without sound"
+  Source: https://www.visla.us/blog/?p=6715
+  Confidence: MEDIUM | cutpilotRelevant: true | bridgeRelevant: true
+• Completion-rate-optimized tight cuts
+  Evidence: "LinkedIn's algorithm in 2026 is obsessed with one metric above all others: completion rate."
+  Source: https://dev.to/synergistdigitalmedia/linkedins-video-algorithm-actually-rewards-this-not-what-everyone-says-50ik
+  Confidence: LOW | cutpilotRelevant: true | bridgeRelevant: false
+• Small-business owners succeeding with short-form video
+  Evidence: "members see widespread success when it comes to posting short-form video, naming small business owners among them"
+  Source: https://tech.co/news/linkedin-tiktok-short-snappy-videos
+  Confidence: LOW | cutpilotRelevant: false | bridgeRelevant: false
+
+============================================================
+BRIDGE TOOL CANDIDATES (bridgeRelevant=true)
+============================================================
+• edit_age_restriction_safe_cut — youtube (MEDIUM)
+• edit_shorts_to_longform_clip — youtube (LOW)
+• edit_sound_sync_shot_cut — tiktok (MEDIUM)
+• edit_firearm_visibility_mask — tiktok (MEDIUM)
+• edit_beat_synced_range_cut — instagram (LOW)
+• edit_reformat_for_linkedin — linkedin (MEDIUM)
+• edit_auto_subtitle_burn_in — linkedin (MEDIUM)

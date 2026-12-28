@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "youtube",
+  "generatedAt": "2026-12-28T13:08:52Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "fd8c46434f7f",
+      "platform": "youtube",
+      "trend": "Hunting/firearms Shorts as bite-sized info and update content from gunfluencers",
+      "evidence": "A summer 2025 guide says YouTube Shorts are a great way for gunfluencers to get bite-sized info and updates to their audience.",
+      "source": "https://gundalorium.com/?p=122719",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "7c94a1d8c013",
+      "platform": "youtube",
+      "trend": "Age-restriction-safe firearm Shorts (policy-driven framing, avoiding automatic/homemade weapon visuals)",
+      "evidence": "After a June 2024 update, the company's policy requires content showing automatic weapons, homemade firearms, or certain accessories to be age restricted to logged-in users over 18.",
+      "source": "https://www.tubefilter.com/2024/10/25/weekly-rundown-gun-creators-kurzgesagt-lunchly/",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_age_restriction_safe_cut",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "dec2c03cc155",
+      "platform": "youtube",
+      "trend": "Creators weighing platform migration as YouTube firearms policy tightens",
+      "evidence": "Tubefilter reported that at least four channels in YouTube's firearms community announced moves to new platforms in response.",
+      "source": "https://www.tubefilter.com/2024/10/25/weekly-rundown-gun-creators-kurzgesagt-lunchly/",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "497b8bc24672",
+      "platform": "youtube",
+      "trend": "Josh Bowman 'Viral Hunts' style hunt-highlight compilations",
+      "evidence": "Social media superstar, Josh Bowman, joins the studio to discuss his hunts on a 2025 DirecTV listing",
+      "source": "https://www.directv.com/guide/SPORT/Viral-Outdoors-Josh-Bowmans-Viral-Hunts-d0acf14f-2717-435b-51a1-b7fe985f5422",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    },
+    {
+      "id": "ae1f336710ad",
+      "platform": "youtube",
+      "trend": "Shorts as the top-of-funnel for GunTube long-form channels",
+      "evidence": "YouTube Shorts are a great way for gunfluencers to get bite-sized info and updates to their audience.",
+      "source": "https://gundalorium.com/?p=122719",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_shorts_to_longform_clip",
+      "rawQuery": "viral YouTube Shorts trends hunting outdoors firearms this week 2026"
+    }
+  ]
+}

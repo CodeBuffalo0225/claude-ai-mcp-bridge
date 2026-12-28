@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "platform": "linkedin",
+  "generatedAt": "2026-12-28T13:08:52Z",
+  "queryCostUsd": 0,
+  "signals": [
+    {
+      "id": "1bd09d613246",
+      "platform": "linkedin",
+      "trend": "Short vertical video under 90 seconds outperforms on LinkedIn",
+      "evidence": "Short-form vertical video (under 90 seconds) is performing best.",
+      "source": "https://www.visla.us/blog/?p=6715",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_reformat_for_linkedin",
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "d90b54ae60a7",
+      "platform": "linkedin",
+      "trend": "Video uploads up 30%+ YoY as LinkedIn pushes short video",
+      "evidence": "Video uploads on the platform have increased over 30% year-over-year",
+      "source": "https://digiday.com/marketing/linkedins-video-push-appears-to-be-working-in-2025/",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "HIGH",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "5a98aa7fd785",
+      "platform": "linkedin",
+      "trend": "Vertical-first export with always-on subtitles",
+      "evidence": "If you're creating content specifically for LinkedIn's short-form feed, shoot or export vertical first. And you should always add subtitles. Most people watch LinkedIn video without sound",
+      "source": "https://www.visla.us/blog/?p=6715",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "MEDIUM",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": true,
+      "suggestedBridgeTool": "edit_auto_subtitle_burn_in",
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "bc6425339cfe",
+      "platform": "linkedin",
+      "trend": "Completion-rate-optimized tight cuts",
+      "evidence": "LinkedIn's algorithm in 2026 is obsessed with one metric above all others: completion rate.",
+      "source": "https://dev.to/synergistdigitalmedia/linkedins-video-algorithm-actually-rewards-this-not-what-everyone-says-50ik",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": true,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    },
+    {
+      "id": "6ba7e15519a4",
+      "platform": "linkedin",
+      "trend": "Small-business owners succeeding with short-form video",
+      "evidence": "members see widespread success when it comes to posting short-form video, naming small business owners among them",
+      "source": "https://tech.co/news/linkedin-tiktok-short-snappy-videos",
+      "firstSeen": "2026-12-28T13:08:52Z",
+      "confidence": "LOW",
+      "cutpilotRelevant": false,
+      "bridgeRelevant": false,
+      "rawQuery": "viral LinkedIn short-form video trends outdoor brands small business 2026"
+    }
+  ]
+}
